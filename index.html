@@ -313,6 +313,13 @@
     .c19{width:96px;height:96px}
     .c19 span{width:150px;margin-left:-75px;margin-top:-11px;font-size:9px;letter-spacing:.1em;padding:5px 0}
   }
+  .faq{display:grid;gap:12px;max-width:820px}
+  .faq details{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  .faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";float:right;color:var(--orange);font-size:20px;line-height:1}
+  .faq details[open] summary::after{content:"−"}
+  .faq details p{margin-top:12px;color:var(--text-2)}
   .ill{display:block;width:118px;height:auto;margin-bottom:6px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
   .stage .no{font-size:52px;font-weight:900;color:transparent;-webkit-text-stroke:1.4px var(--orange);line-height:1}
   .stage h3{font-size:19px;margin:22px 0 10px;text-transform:uppercase;letter-spacing:.04em}
@@ -466,6 +473,7 @@
     .reveal{opacity:1;transform:none}
   }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where is 7RAA based?", "acceptedAnswer": {"@type": "Answer", "text": "7RAA is based in Colombo, Sri Lanka, at Maradana Road, Colombo 01000. We work with clients in Sri Lanka and around the world."}}, {"@type": "Question", "name": "Do you work with clients outside Sri Lanka?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We deliver remotely across time zones, with clear milestones, approvals and regular reporting for clients anywhere."}}, {"@type": "Question", "name": "Do I need all seven stages?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every project is scoped to your goals. You can start with one stage, such as research or branding, or run the full programme."}}, {"@type": "Question", "name": "Can you help an existing business grow?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Established businesses can refresh their identity, improve customer experience and systems, and reach new markets."}}, {"@type": "Question", "name": "Do you build hardware and IoT products?", "acceptedAnswer": {"@type": "Answer", "text": "Stage 5, Engineering & Integration, covers hardware, embedded software and IoT. The exact scope is confirmed in each project proposal."}}, {"@type": "Question", "name": "How is pricing decided?", "acceptedAnswer": {"@type": "Answer", "text": "Each project starts with a consultation and a written proposal covering scope, deliverables, timeline, costs and milestones before any work begins."}}]}</script>
 </head>
 <body>
 
@@ -801,6 +809,74 @@
   </section>
 
   <!-- CONTACT -->
+  <!-- GROWTH: Sri Lanka and worldwide -->
+  <section id="growth" class="alt">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Business growth</span>
+          <h2>Rooted in Colombo.<br>Built for businesses worldwide.</h2>
+        </div>
+        <p class="lead">7RAA helps Sri Lankan and international businesses grow, from the first idea to a launched product and a larger market.</p>
+      </div>
+      <div class="solutions">
+        <article class="sol reveal">
+          <span class="tag">Sri Lanka</span>
+          <h3 style="margin-top:14px">Local roots, real markets</h3>
+          <p>Based in Colombo, we understand how Sri Lankan customers buy and how local businesses scale, and we apply that to every plan.</p>
+        </article>
+        <article class="sol reveal">
+          <span class="tag">Worldwide</span>
+          <h3 style="margin-top:14px">Remote-ready delivery</h3>
+          <p>Clear milestones, approvals and reporting keep projects on track for clients across time zones.</p>
+        </article>
+        <article class="sol reveal">
+          <span class="tag">Growth</span>
+          <h3 style="margin-top:14px">One plan, measured results</h3>
+          <p>Research, brand, product, marketing and launch work toward one goal, so growth is tracked rather than guessed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently asked.</h2>
+        </div>
+      </div>
+      <div class="faq reveal">
+        <details>
+          <summary>Where is 7RAA based?</summary>
+          <p>7RAA is based in Colombo, Sri Lanka, at Maradana Road, Colombo 01000. We work with clients in Sri Lanka and around the world.</p>
+        </details>
+        <details>
+          <summary>Do you work with clients outside Sri Lanka?</summary>
+          <p>Yes. We deliver remotely across time zones, with clear milestones, approvals and regular reporting for clients anywhere.</p>
+        </details>
+        <details>
+          <summary>Do I need all seven stages?</summary>
+          <p>No. Every project is scoped to your goals. You can start with one stage, such as research or branding, or run the full programme.</p>
+        </details>
+        <details>
+          <summary>Can you help an existing business grow?</summary>
+          <p>Yes. Established businesses can refresh their identity, improve customer experience and systems, and reach new markets.</p>
+        </details>
+        <details>
+          <summary>Do you build hardware and IoT products?</summary>
+          <p>Stage 5, Engineering & Integration, covers hardware, embedded software and IoT. The exact scope is confirmed in each project proposal.</p>
+        </details>
+        <details>
+          <summary>How is pricing decided?</summary>
+          <p>Each project starts with a consultation and a written proposal covering scope, deliverables, timeline, costs and milestones before any work begins.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap">
       <div class="cta reveal">
