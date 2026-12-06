@@ -1,0 +1,50 @@
+.global-reach {
+  padding-block: clamp(28px, 5svh, 58px);
+  background: radial-gradient(ellipse at 16% 8%, #e2e8ce 0%, transparent 60%), linear-gradient(132deg, #e4dfc8 4%, #f6cf94 58%, #ed9e75 100%);
+  color: var(--ink);
+}
+.reach-heading { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: end; gap: 24px; }
+.reach-heading .section-kicker { margin-bottom: 12px; }
+.reach-heading > p { max-width: 32ch; justify-self: end; font-size: clamp(1rem, 1.55vw, 1.31rem); font-weight: 750; line-height: 1.42; letter-spacing: -.025em; }
+.reach-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); column-gap: clamp(22px, 5vw, 72px); }
+.reach-map {
+  position: relative;
+  grid-column: 1 / -1;
+  width: min(100%, 980px, 108svh);
+  aspect-ratio: 12 / 5;
+  margin: clamp(17px, 3.1svh, 36px) auto;
+}
+.reach-land { object-fit: contain; }
+.reach-routes { position: absolute; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; }
+.reach-pin { position: absolute; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--ink); transform: translate(-50%, -50%); }
+.reach-pin:hover, .reach-pin:focus-visible, .reach-pin[aria-pressed="true"] { z-index: 2; }
+.reach-pin-dot { display: grid; place-items: center; width: 15px; height: 15px; border-radius: 50%; border: 2px solid var(--ink); background: #fbe6a8; box-shadow: 0 0 0 3px #fff2bc75; transition: scale .2s, background .2s, box-shadow .2s; }
+.reach-pin-dot::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--ink); }
+.reach-pin:hover .reach-pin-dot, .reach-pin[aria-pressed="true"] .reach-pin-dot { scale: 1.2; background: var(--gold); box-shadow: 0 0 0 4px #fff4bf8c; }
+.reach-pin-label { position: absolute; bottom: calc(100% - 3px); left: 50%; transform: translateX(-50%); border-radius: 20px; background: var(--ink); color: var(--paper); padding: 5px 10px; font-weight: 750; font-size: .72rem; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.reach-pin:hover .reach-pin-label, .reach-pin[aria-pressed="true"] .reach-pin-label, .reach-pin:focus-visible .reach-pin-label { opacity: 1; }
+.reach-pin[data-location="asia-pacific"] .reach-pin-label { transform: translateX(-66%); }
+.reach-detail, .reach-facts { border-block-start: 1px solid #152f274d; padding-block-start: clamp(12px, 1.8svh, 22px); }
+.reach-detail .kicker { margin-bottom: 6px; }
+.reach-detail h3 { font-size: clamp(1.24rem, 1.15rem + .6vw, 1.7rem); line-height: 1.12; letter-spacing: -.037em; }
+.reach-detail > p:not(.kicker) { max-width: 53ch; margin: 7px 0 8px; line-height: 1.49; font-weight: 630; font-size: .91rem; }
+.reach-detail .line-link { min-height: 33px; align-items: center; }
+.reach-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; gap: clamp(14px, 2.1vw, 32px); margin: 0; }
+.reach-facts div + div { padding-inline-start: clamp(10px, 1.3vw, 20px); border-inline-start: 1px solid #152f2745; }
+.reach-facts dt { font: 900 clamp(2.5rem, 1.8rem + 2vw, 3.8rem)/.9 var(--display); letter-spacing: -.02em; }
+.reach-facts dd { max-width: 21ch; margin: 7px 0 0; font-size: clamp(.83rem, 1.16vw, .96rem); font-weight: 780; line-height: 1.35; }
+.studio-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.studio-links .line-link:hover, .reach-detail .line-link:hover { color: #733f26; }
+
+@media (min-width: 761px) and (max-height: 680px) {
+  .reach-map { width: min(100%, 96svh); margin-block: 14px; }
+}
+
+@media (max-width: 760px) {
+  .reach-heading, .reach-layout { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .reach-heading > p { justify-self: start; }
+  .reach-map { width: 100%; margin-block: 6px; }
+  .reach-pin-label { font-size: .64rem; padding: 4px 7px; }
+  .reach-detail .line-link { min-height: 44px; }
+  .reach-facts { padding-top: 14px; }
+}

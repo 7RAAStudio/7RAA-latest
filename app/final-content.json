@@ -1,0 +1,2228 @@
+{
+  "en": {
+    "ui": {
+      "skip": "Skip to content",
+      "services": "Services",
+      "studio": "Studio",
+      "audience": "Who we help",
+      "language": "Language",
+      "menu": "Menu",
+      "closeMenu": "Close menu",
+      "contact": "Get in touch",
+      "top": "Back to top",
+      "pause": "Pause motion",
+      "resume": "Resume motion",
+      "globalReach": "Global reach",
+      "further": "Built to go further.",
+      "worldwide": "Based in Colombo, Sri Lanka. Working with teams worldwide.",
+      "homeTitle": "Our home in Sri Lanka",
+      "homeDetail": "Our team brings strategy, design and engineering together in Colombo.",
+      "americas": "Americas",
+      "europe": "Europe",
+      "asiaPacific": "Asia-Pacific",
+      "timezoneTitle": "Working across time zones",
+      "chooseRegion": "Choose a region",
+      "colombo": "Colombo",
+      "exploreReach": "See our global reach",
+      "heroLocation": "Laccadive Sea · Sri Lanka",
+      "coralSea": "Coral Sea",
+      "chooseOption": "Choose an option",
+      "continueWhatsapp": "Continue in WhatsApp",
+      "whatsappNote": "Review and send your message in WhatsApp.",
+      "exploreStories": "Explore the stories",
+      "findColombo": "Find us in Colombo",
+      "brandProduct": "Brand & product",
+      "technology": "Technology",
+      "launchGrowth": "Launch & growth",
+      "social": "Social media",
+      "home": "7RAA home",
+      "siteBy": "Site by"
+    },
+    "hero": {
+      "title": [
+        "Beyond the",
+        "Seven Seas."
+      ],
+      "description": "A Global Brand & Technology Development Company",
+      "cta": "Start a project"
+    },
+    "about": {
+      "label": "About 7RAA",
+      "title": "Every great product begins with an idea. We help it become something real.",
+      "detail": "Through research, strategy, branding, digital development, engineering, advertising and launch support, we bring the right capabilities together under one connected journey. From the first question to the first customer, and beyond, we help ideas reach further.",
+      "displayTitle": "Local roots. Open horizons."
+    },
+    "capabilities": {
+      "label": "Services",
+      "title": "Research first",
+      "detail": "Not every project needs every service. We assess the need and coordinate only what it takes.",
+      "cta": "Explore the seven stages",
+      "groups": [
+        {
+          "name": "Strategy",
+          "detail": "A practical blueprint for what to build and how."
+        },
+        {
+          "name": "Brand & product",
+          "detail": "A coherent identity and design direction."
+        },
+        {
+          "name": "Technology",
+          "detail": "An integrated technology solution, physical parts included."
+        },
+        {
+          "name": "Launch & growth",
+          "detail": "A launched solution with a path to keep growing."
+        }
+      ]
+    },
+    "process": {
+      "label": "The Seven Ways",
+      "title": "Follow one idea through all seven stages.",
+      "detail": "The seven stages can be delivered as a complete programme or as selected services. Your scope is tailored to your goals."
+    },
+    "stages": [
+      {
+        "title": "Research & Discovery",
+        "summary": "A researched foundation and a clearer opportunity.",
+        "detail": "We study the market, your users and competitors before anything gets built.",
+        "deliverables": [
+          "Market & audience research",
+          "Competitor analysis",
+          "Market-gap identification",
+          "Feasibility validation"
+        ]
+      },
+      {
+        "title": "Architecture & Strategy",
+        "summary": "A practical blueprint for what to build and how.",
+        "detail": "We turn the validated idea into a plan: scope, roadmap and technical architecture.",
+        "deliverables": [
+          "Business & product model",
+          "Scope & roadmap",
+          "Technical architecture",
+          "Delivery phases & priorities"
+        ]
+      },
+      {
+        "title": "Branding & Identity",
+        "summary": "A coherent identity and design direction.",
+        "detail": "We shape the name, logo, colours and a brand people remember.",
+        "deliverables": [
+          "Naming & positioning",
+          "Logo & visual identity",
+          "Colour, type & guidelines",
+          "UI/UX design"
+        ]
+      },
+      {
+        "title": "Application & Digital Product",
+        "summary": "Working digital products built to the agreed requirements.",
+        "detail": "We build the websites, apps and backend that bring the product to life.",
+        "deliverables": [
+          "Websites & web applications",
+          "Android applications",
+          "iOS applications",
+          "Backend, APIs & databases",
+          "Testing & deployment",
+          "Product integration"
+        ]
+      },
+      {
+        "title": "Engineering & Integration",
+        "summary": "An integrated technology solution, physical parts included.",
+        "detail": "We connect software with hardware, embedded systems and IoT when a product needs it.",
+        "deliverables": [
+          "Hardware product development",
+          "Embedded software & firmware",
+          "IoT & connected devices",
+          "Prototyping & testing"
+        ]
+      },
+      {
+        "title": "Advertising & Amplification",
+        "summary": "A consistent market presence you can measure.",
+        "detail": "We bring the brand to the right audience with content, design and campaigns.",
+        "deliverables": [
+          "Digital marketing strategy",
+          "Social media & content",
+          "Design, photo & video",
+          "Paid campaigns",
+          "Performance reporting"
+        ]
+      },
+      {
+        "title": "Activation & Advancement",
+        "summary": "A launched solution with a path to keep growing.",
+        "detail": "We launch, roll out and keep improving so the solution keeps growing.",
+        "deliverables": [
+          "Product & brand launch",
+          "Market introduction",
+          "Implementation support",
+          "Maintenance & improvement",
+          "Expansion planning"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "REACH",
+        "ATTRACT",
+        "AMPLIFY"
+      ],
+      "detail": "The outward-facing purpose of 7RAA. It complements the seven-stage delivery framework rather than replacing it."
+    },
+    "audience": {
+      "label": "Solutions",
+      "title": "Built for whoever is building.",
+      "detail": "Not every project needs every service. We assess the need and coordinate only what it takes.",
+      "groups": [
+        {
+          "name": "Individuals & Founders",
+          "value": "Individual or founder",
+          "title": "Validate & shape",
+          "description": "Turn an idea into a viable product or venture, with research, strategy and a clear first version."
+        },
+        {
+          "name": "Startups",
+          "value": "Startup",
+          "title": "Build & launch",
+          "description": "Brand, digital platforms, applications and a launch presence, delivered as one connected programme."
+        },
+        {
+          "name": "Established Businesses",
+          "value": "Established business",
+          "title": "Modernise & expand",
+          "description": "Refresh identity, customer experience, systems and market reach without starting from zero."
+        }
+      ]
+    },
+    "why": {
+      "label": "Why 7RAA",
+      "title": "Why have so few world brands come from our community?",
+      "detail": "7RAA is a research journey. We look at our community's strengths and opportunities, and we turn them into a clear way to build world brands.",
+      "blocks": [
+        {
+          "label": "The question",
+          "title": "Talent and capital, but few global brands",
+          "detail": "Our community has skilled people and entrepreneurs around the world. Yet many businesses that start locally never grow into global brands. Why?"
+        },
+        {
+          "label": "The journey",
+          "title": "Research, then build",
+          "detail": "We research the causes and the openings, then design a method to close the gap: from idea and strategy to brand, product and market."
+        },
+        {
+          "label": "The experience",
+          "title": "Brands we have built and grown",
+          "detail": "The team behind 7RAA has built and grown HABB Global and 24hours.lk. That experience shapes the Seven Ways methodology, and we bring it to others."
+        }
+      ]
+    },
+    "stories": {
+      "label": "Stories and conversations",
+      "title": "Learn the journey, in your own time.",
+      "detail": "We are starting with video, expert talks and podcasts that share the research and the Seven Ways methodology.",
+      "status": "Coming soon",
+      "blocks": [
+        {
+          "title": "Brand story video",
+          "detail": "Why world brands have not yet come from our community, and what we can do about it."
+        },
+        {
+          "title": "Experience talks",
+          "detail": "Founders and experts share what they learned building and growing businesses."
+        },
+        {
+          "title": "The 7RAA podcast",
+          "detail": "Long-form conversations on research, strategy and building global brands from local roots."
+        }
+      ]
+    },
+    "faq": {
+      "label": "Questions",
+      "title": "Frequently asked.",
+      "items": [
+        [
+          "What is 7RAA?",
+          "7RAA is a research journey. We study the strengths and opportunities of our local community, then use our Seven Ways methodology to help build world brands from them."
+        ],
+        [
+          "Why research first?",
+          "Most businesses start with a product and hope for a market. We start with research: who the customers are, what the gap is and what the idea needs before anything gets built."
+        ],
+        [
+          "What are the Seven Ways?",
+          "Research and Discovery, Architecture and Strategy, Branding and Identity, Application and Digital Product Development, Engineering and Integration, Advertising and Amplification, and Activation and Advancement."
+        ],
+        [
+          "Who is 7RAA for?",
+          "Founders, startups and established businesses in Sri Lanka and around the world who want to turn an idea into a brand that can grow globally."
+        ],
+        [
+          "Can I join the journey?",
+          "Yes. Share your idea, experience or knowledge through the contact form or email info@7raa.com. We are building this with our community."
+        ],
+        [
+          "Where is 7RAA based?",
+          "7RAA is based in Colombo, Sri Lanka, at Maradana Road, Colombo 01000, and works with clients worldwide."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "Start a conversation",
+      "title": [
+        "Ideas to identity.",
+        "Identity to innovation."
+      ],
+      "detail": "Tell us what you are building. We will reply with a short consultation plan and the stages that fit.",
+      "address": "Maradana Road, Colombo 01000, Sri Lanka",
+      "audience": "I am a…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "Individual or founder"
+        },
+        {
+          "value": "Startup",
+          "label": "Startup"
+        },
+        {
+          "value": "Established business",
+          "label": "Established business"
+        },
+        {
+          "value": "Product innovator",
+          "label": "Product innovator"
+        }
+      ],
+      "fields": [
+        "Your name",
+        "Work email",
+        "A few words about your idea or challenge"
+      ],
+      "note": "We reply with a scope and timeline. Final scope, costs and milestones are confirmed in a proposal for each client."
+    },
+    "stats": [
+      "connected stages from idea to growth",
+      "audiences: founders, startups & established businesses"
+    ],
+    "metadata": {
+      "description": "7RAA is a research journey from Colombo, Sri Lanka, turning local strengths into world brands through our Seven Ways methodology."
+    },
+    "reachDetails": [
+      "Our team brings strategy, design and engineering together in Colombo.",
+      "We agree on overlapping hours for live discussions and share written updates so work can move between meetings.",
+      "We agree on the review schedule and use shared milestones to keep decisions and handoffs clear.",
+      "We plan workshops, demos and handoffs around the hours that work for your team."
+    ]
+  },
+  "ta": {
+    "ui": {
+      "skip": "உள்ளடக்கத்திற்குச் செல்லுங்கள்",
+      "services": "சேவைகள்",
+      "studio": "ஸ்டூடியோ",
+      "audience": "யாருக்கு உதவுகிறோம்",
+      "language": "மொழி",
+      "menu": "பட்டி",
+      "closeMenu": "பட்டியை மூடு",
+      "contact": "தொடர்பு கொள்ளுங்கள்",
+      "top": "மேலே செல்லுங்கள்",
+      "pause": "அசைவை நிறுத்து",
+      "resume": "அசைவைத் தொடங்கு",
+      "globalReach": "உலகளாவிய அணுகல்",
+      "further": "எல்லைகளைத் தாண்டி.",
+      "worldwide": "இலங்கையின் கொழும்பிலிருந்து உலகெங்கிலும் உள்ள குழுக்களுடன் பணியாற்றுகிறோம்.",
+      "homeTitle": "இலங்கையில் எங்கள் தளம்",
+      "homeDetail": "கொழும்பில் எங்கள் குழு உத்தி, வடிவமைப்பு மற்றும் பொறியியலை ஒருங்கிணைக்கிறது.",
+      "americas": "அமெரிக்கக் கண்டங்கள்",
+      "europe": "ஐரோப்பா",
+      "asiaPacific": "ஆசியா–பசிபிக்",
+      "timezoneTitle": "நேர மண்டலங்களைக் கடந்து பணியாற்றுவது",
+      "chooseRegion": "ஒரு பகுதியைத் தேர்ந்தெடுக்கவும்",
+      "colombo": "கொழும்பு",
+      "exploreReach": "எங்கள் உலகளாவிய அணுகலைப் பாருங்கள்",
+      "heroLocation": "லட்சத்தீவுக் கடல் · இலங்கை",
+      "coralSea": "பவளக் கடல்",
+      "chooseOption": "ஒரு விருப்பத்தைத் தேர்ந்தெடுக்கவும்",
+      "continueWhatsapp": "WhatsApp-ல் தொடருங்கள்",
+      "whatsappNote": "WhatsApp-ல் செய்தியைப் பார்த்து அனுப்புங்கள்.",
+      "exploreStories": "கதைகளைப் பாருங்கள்",
+      "findColombo": "கொழும்பில் எங்களைக் கண்டறியுங்கள்",
+      "brandProduct": "பிராண்ட் & தயாரிப்பு",
+      "technology": "தொழில்நுட்பம்",
+      "launchGrowth": "வெளியீடு & வளர்ச்சி",
+      "social": "சமூக ஊடகங்கள்",
+      "home": "7RAA முகப்பு",
+      "siteBy": "தளத்தை உருவாக்கியது"
+    },
+    "hero": {
+      "title": [
+        "ஏழு கடல்களை",
+        "தாண்டி."
+      ],
+      "description": "உலகளாவிய பிராண்ட் & தொழில்நுட்ப மேம்பாட்டு நிறுவனம்",
+      "cta": "ஒரு திட்டத்தைத் தொடங்குங்கள்"
+    },
+    "about": {
+      "label": "7RAA பற்றி",
+      "title": "ஒவ்வொரு சிறந்த தயாரிப்பும் ஒரு யோசனையிலிருந்து தொடங்குகிறது. அதை உண்மையாக்க நாங்கள் உதவுகிறோம்.",
+      "detail": "ஆராய்ச்சி, உத்தி, பிராண்டிங், டிஜிட்டல் மேம்பாடு, பொறியியல், விளம்பரம் மற்றும் தொடக்க ஆதரவு மூலம், சரியான திறன்களை ஒரே இணைந்த பயணத்தில் ஒன்றிணைக்கிறோம். முதல் கேள்வியிலிருந்து முதல் வாடிக்கையாளர் வரை, அதற்கும் அப்பால், யோசனைகள் இன்னும் தொலைவை எட்ட உதவுகிறோம்.",
+      "displayTitle": "உள்ளூர் வேர்கள். திறந்த எல்லைகள்."
+    },
+    "capabilities": {
+      "label": "சேவைகள்",
+      "title": "முதலில் ஆராய்ச்சி",
+      "detail": "ஒவ்வொரு திட்டத்திற்கும் எல்லா சேவைகளும் தேவையில்லை. தேவையை மதிப்பிட்டு, தேவையானதை மட்டுமே ஒருங்கிணைக்கிறோம்.",
+      "cta": "ஏழு நிலைகளையும் பாருங்கள",
+      "groups": [
+        {
+          "name": "உத்தி",
+          "detail": "எதை எப்படி உருவாக்குவது என்பதற்கான நடைமுறை வரைபடம்."
+        },
+        {
+          "name": "பிராண்ட் & தயாரிப்பு",
+          "detail": "ஒத்திசைவான அடையாளமும் வடிவமைப்புத் திசையும்."
+        },
+        {
+          "name": "தொழில்நுட்பம்",
+          "detail": "இயற்பியல் பாகங்களையும் உள்ளடக்கிய ஒருங்கிணைந்த தொழில்நுட்பத் தீர்வு."
+        },
+        {
+          "name": "வெளியீடு & வளர்ச்சி",
+          "detail": "தொடர்ந்து வளர வழியுள்ள வெளியிடப்பட்ட தீர்வு."
+        }
+      ]
+    },
+    "process": {
+      "label": "ஏழு வழிகள்",
+      "title": "ஒரே யோசனையை ஏழு நிலைகளிலும் பின்தொடருங்கள்.",
+      "detail": "ஏழு நிலைகளையும் முழு திட்டமாகவோ அல்லது தேர்ந்தெடுத்த சேவைகளாகவோ வழங்கலாம். உங்கள் இலக்குகளுக்கு ஏற்ப உங்கள் வரம்பு வடிவமைக்கப்படுகிறது."
+    },
+    "stages": [
+      {
+        "title": "ஆராய்ச்சி & கண்டுபிடிப்பு",
+        "summary": "ஆராய்ந்த அடித்தளம் மற்றும் தெளிவான வாய்ப்பு.",
+        "detail": "எதுவும் உருவாக்கப்படுவதற்கு முன், சந்தை, உங்கள் பயனர்கள் மற்றும் போட்டியாளர்களை ஆய்வு செய்கிறோம்.",
+        "deliverables": [
+          "சந்தை & பார்வையாளர் ஆராய்ச்சி",
+          "போட்டியாளர் பகுப்பாய்வு",
+          "சந்தை இடைவெளி அடையாளம்",
+          "சாத்தியக்கூறு சரிபார்ப்பு"
+        ]
+      },
+      {
+        "title": "கட்டமைப்பு & உத்தி",
+        "summary": "எதை எப்படி உருவாக்குவது என்பதற்கான நடைமுறை வரைபடம்.",
+        "detail": "சரிபார்க்கப்பட்ட யோசனையை வரம்பு, வழித்தடம் மற்றும் தொழில்நுட்ப கட்டமைப்புடன் ஒரு திட்டமாக மாற்றுகிறோம்.",
+        "deliverables": [
+          "வணிக & தயாரிப்பு மாதிரி",
+          "வரம்பு & வழித்தடம்",
+          "தொழில்நுட்ப கட்டமைப்பு",
+          "வழங்கல் கட்டங்கள் & முன்னுரிமைகள்"
+        ]
+      },
+      {
+        "title": "பிராண்டிங் & அடையாளம்",
+        "summary": "ஒத்திசைவான அடையாளமும் வடிவமைப்புத் திசையும்.",
+        "detail": "மக்கள் நினைவில் வைத்திருக்கும் பெயர், லோகோ, நிறங்கள் மற்றும் பிராண்டை வடிவமைக்கிறோம்.",
+        "deliverables": [
+          "பெயரிடல் & நிலைப்படுத்தல்",
+          "லோகோ & காட்சி அடையாளம்",
+          "நிறம், எழுத்துரு & வழிகாட்டுதல்கள்",
+          "UI/UX வடிவமைப்பு"
+        ]
+      },
+      {
+        "title": "செயலி & டிஜிட்டல் தயாரிப்பு",
+        "summary": "ஒப்புக்கொண்ட தேவைகளின்படி உருவாக்கப்பட்ட செயல்படும் டிஜிட்டல் தயாரிப்புகள்.",
+        "detail": "தயாரிப்பை உயிர்ப்பிக்கும் இணையதளங்கள், செயலிகள் மற்றும் பின்தளத்தை உருவாக்குகிறோம்.",
+        "deliverables": [
+          "இணையதளங்கள் & வலை பயன்பாடுகள்",
+          "Android செயலிகள்",
+          "iOS செயலிகள்",
+          "பின்தளம், APIகள் & தரவுத்தளங்கள்",
+          "சோதனை & வெளியீடு",
+          "தயாரிப்பு ஒருங்கிணைப்பு"
+        ]
+      },
+      {
+        "title": "பொறியியல் & ஒருங்கிணைப்பு",
+        "summary": "இயற்பியல் பாகங்களையும் உள்ளடக்கிய ஒருங்கிணைந்த தொழில்நுட்பத் தீர்வு.",
+        "detail": "தேவைப்படும்போது மென்பொருளை வன்பொருள், உட்பொதிந்த அமைப்புகள் மற்றும் IoT உடன் இணைக்கிறோம்.",
+        "deliverables": [
+          "வன்பொருள் தயாரிப்பு மேம்பாடு",
+          "உட்பொதிந்த மென்பொருள் & ஃபார்ம்வேர்",
+          "IoT & இணைக்கப்பட்ட சாதனங்கள்",
+          "முன்மாதிரி & சோதனை"
+        ]
+      },
+      {
+        "title": "விளம்பரம் & பெருக்கம்",
+        "summary": "அளவிடக்கூடிய, நிலையான சந்தை இருப்பு.",
+        "detail": "சரியான பார்வையாளர்களிடம் உள்ளடக்கம், வடிவமைப்பு மற்றும் பிரச்சாரங்கள் மூலம் பிராண்டைக் கொண்டு செல்கிறோம்.",
+        "deliverables": [
+          "டிஜிட்டல் சந்தைப்படுத்தல் உத்தி",
+          "சமூக ஊடகம் & உள்ளடக்கம்",
+          "வடிவமைப்பு, புகைப்படம் & வீடியோ",
+          "கட்டண பிரச்சாரங்கள்",
+          "செயல்திறன் அறிக்கை"
+        ]
+      },
+      {
+        "title": "செயல்படுத்தல் & முன்னேற்றம்",
+        "summary": "தொடர்ந்து வளர வழியுள்ள வெளியிடப்பட்ட தீர்வு.",
+        "detail": "தீர்வு தொடர்ந்து வளர, அதை வெளியிட்டு, விரிவுபடுத்தி, தொடர்ந்து மேம்படுத்துகிறோம்.",
+        "deliverables": [
+          "தயாரிப்பு & பிராண்ட் வெளியீடு",
+          "சந்தை அறிமுகம்",
+          "செயல்படுத்தல் ஆதரவு",
+          "பராமரிப்பு & மேம்பாடு",
+          "விரிவாக்கத் திட்டமிடல்"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "சென்றடை",
+        "கவர்",
+        "பெருக்கு"
+      ],
+      "detail": "7RAA-வின் வெளிப்புற நோக்கம். இது ஏழு நிலை வழங்கல் கட்டமைப்பை மாற்றாமல் அதனை நிறைவு செய்கிறது."
+    },
+    "audience": {
+      "label": "தீர்வுகள்",
+      "title": "உருவாக்குபவர்கள் அனைவருக்கும் உருவாக்கப்பட்டது.",
+      "detail": "ஒவ்வொரு திட்டத்திற்கும் எல்லா சேவைகளும் தேவையில்லை. தேவையை மதிப்பிட்டு, தேவையானதை மட்டுமே ஒருங்கிணைக்கிறோம்.",
+      "groups": [
+        {
+          "name": "தனிநபர்கள் & நிறுவனர்கள்",
+          "value": "Individual or founder",
+          "title": "சரிபார்த்து வடிவமைக்கவும்",
+          "description": "ஒரு யோசனையை ஆராய்ச்சி, உத்தி மற்றும் தெளிவான முதல் பதிப்புடன் சாத்தியமான தயாரிப்பாக அல்லது நிறுவனமாக மாற்றுங்கள்."
+        },
+        {
+          "name": "ஸ்டார்ட்அப்கள்",
+          "value": "Startup",
+          "title": "உருவாக்கி தொடங்குங்கள்",
+          "description": "பிராண்ட், டிஜிட்டல் தளங்கள், செயலிகள் மற்றும் வெளியீட்டு இருப்பு, ஒரே இணைந்த திட்டமாக வழங்கப்படுகின்றன."
+        },
+        {
+          "name": "நிறுவப்பட்ட வணிகங்கள்",
+          "value": "Established business",
+          "title": "நவீனப்படுத்தி விரிவாக்குங்கள்",
+          "description": "பூஜ்ஜியத்திலிருந்து தொடங்காமல் அடையாளம், வாடிக்கையாளர் அனுபவம், அமைப்புகள் மற்றும் சந்தை சென்றடைதலைப் புதுப்பியுங்கள்."
+        }
+      ]
+    },
+    "why": {
+      "label": "ஏன் 7RAA",
+      "title": "நம் சமூகத்திலிருந்து ஏன் உலக பிராண்டுகள் மிகக் குறைவாக உருவாகியுள்ளன?",
+      "detail": "7RAA ஒரு ஆராய்ச்சிப் பயணம். நம் சமூகத்தின் பலங்களையும் வாய்ப்புகளையும் ஆராய்ந்து, உலக பிராண்டுகளை உருவாக்க அவற்றை ஒரு தெளிவான வழியாக மாற்றுகிறோம்.",
+      "blocks": [
+        {
+          "label": "கேள்வி",
+          "title": "திறமையும் மூலதனமும் உள்ளது, ஆனால் உலகளாவிய பிராண்டுகள் குறைவு",
+          "detail": "நம் சமூகத்தில் உலகம் முழுவதும் திறமையான மக்களும் தொழில்முனைவோரும் இருக்கிறார்கள். ஆனால் உள்ளூரில் தொடங்கும் பல வணிகங்கள் உலக பிராண்டுகளாக வளர்வதில்லை. ஏன்?"
+        },
+        {
+          "label": "பயணம்",
+          "title": "ஆராய்ந்து, பிறகு உருவாக்குங்கள்",
+          "detail": "காரணங்களையும் வாய்ப்புகளையும் ஆராய்கிறோம், பிறகு இடைவெளியை மூட ஒரு முறையை வடிவமைக்கிறோம்: யோசனை மற்றும் உத்தியிலிருந்து பிராண்ட், தயாரிப்பு மற்றும் சந்தை வரை."
+        },
+        {
+          "label": "அனுபவம",
+          "title": "நாங்கள் உருவாக்கி வளர்த்த பிராண்டுகள்",
+          "detail": "7RAA பின்னால் உள்ள குழு HABB Global மற்றும் 24hours.lk ஆகியவற்றை உருவாக்கி வளர்த்துள்ளது. அந்த அனுபவம் Seven Ways முறையை வடிவமைக்கிறது, அதை நாங்கள் மற்றவர்களுடன் பகிர்கிறோம்."
+        }
+      ]
+    },
+    "stories": {
+      "label": "கதைகளும் உரையாடல்களும்",
+      "title": "பயணத்தை உங்கள் சொந்த நேரத்தில் அறியுங்கள்.",
+      "detail": "வீடியோ, நிபுணர் உரைகள் மற்றும் பாட்காஸ்ட்களுடன் தொடங்குகிறோம். அவை ஆராய்ச்சியையும் Seven Ways முறையையும் பகிர்ந்துகொள்ளும்.",
+      "status": "விரைவில்",
+      "blocks": [
+        {
+          "title": "பிராண்ட் கதை வீடியோ",
+          "detail": "நம் சமூகத்திலிருந்து உலக பிராண்டுகள் ஏன் இன்னும் உருவாகவில்லை, அதை எப்படி மாற்றலாம் என்பது பற்றி."
+        },
+        {
+          "title": "அனுபவ உரைகள்",
+          "detail": "நிறுவனர்களும் நிபுணர்களும் வணிகங்களை உருவாக்கி வளர்த்ததில் கற்றுக்கொண்டதைப் பகிர்கிறார்கள்."
+        },
+        {
+          "title": "7RAA பாட்காஸ்ட்",
+          "detail": "உள்ளூர் வேர்களிலிருந்து உலக பிராண்டுகளை உருவாக்குவது பற்றிய ஆராய்ச்சி, உத்தி மற்றும் நீண்ட உரையாடல்கள்."
+        }
+      ]
+    },
+    "faq": {
+      "label": "கேள்விகள்",
+      "title": "அடிக்கடி கேட்கப்படும் கேள்விகள்.",
+      "items": [
+        [
+          "7RAA என்றால் என்ன?",
+          "7RAA ஒரு ஆராய்ச்சிப் பயணம். நம் உள்ளூர் சமூகத்தின் பலங்களையும் வாய்ப்புகளையும் ஆராய்ந்து, அவற்றிலிருந்து உலக பிராண்டுகளை உருவாக்க எங்கள் Seven Ways முறையைப் பயன்படுத்துகிறோம்."
+        ],
+        [
+          "ஏன் முதலில் ஆராய்ச்சி?",
+          "பெரும்பாலான வணிகங்கள் ஒரு தயாரிப்புடன் தொடங்கி சந்தையை எதிர்பார்க்கின்றன. நாங்கள் ஆராய்ச்சியுடன் தொடங்குகிறோம்: வாடிக்கையாளர்கள் யார், இடைவெளி என்ன, எதையும் உருவாக்கும் முன் யோசனைக்கு என்ன தேவை."
+        ],
+        [
+          "Seven Ways என்றால் என்ன?",
+          "ஆராய்ச்சி & கண்டுபிடிப்பு, கட்டமைப்பு & உத்தி, பிராண்டிங் & அடையாளம், செயலி & டிஜிட்டல் தயாரிப்பு மேம்பாடு, பொறியியல் & ஒருங்கிணைப்பு, விளம்பரம் & பெருக்கம், மற்றும் செயல்படுத்தல் & முன்னேற்றம்."
+        ],
+        [
+          "7RAA யாருக்காக?",
+          "இலங்கையிலும் உலகெங்கிலும் உள்ள நிறுவனர்கள், ஸ்டார்ட்அப்கள் மற்றும் நிறுவப்பட்ட வணிகங்கள், உலக அளவில் வளரக்கூடிய பிராண்டாக ஒரு யோசனையை மாற்ற விரும்புபவர்களுக்கு."
+        ],
+        [
+          "இந்தப் பயணத்தில் நான் இணையலாமா?",
+          "ஆம். உங்கள் யோசனை, அனுபவம் அல்லது அறிவை தொடர்பு படிவம் அல்லது info@7raa.com மூலம் பகிருங்கள். நாங்கள் இதை எங்கள் சமூகத்துடன் சேர்ந்து உருவாக்குகிறோம்."
+        ],
+        [
+          "7RAA எங்கே உள்ளது?",
+          "7RAA கொழும்பு, இலங்கையில், Maradana Road, Colombo 01000 இல் உள்ளது. உலகம் முழுவதும் உள்ள வாடிக்கையாளர்களுடன் பணியாற்றுகிறது."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "ஒரு உரையாடலைத் தொடங்குங்கள்",
+      "title": [
+        "யோசனையிலிருந்து அடையாளம் வரை.",
+        "அடையாளத்திலிருந்து புதுமை வரை."
+      ],
+      "detail": "நீங்கள் எதை உருவாக்குகிறீர்கள் என்று சொல்லுங்கள். ஒரு குறுகிய ஆலோசனைத் திட்டத்தையும் பொருத்தமான நிலைகளையும் பதிலாக அனுப்புவோம்.",
+      "address": "Maradana Road, Colombo 01000, இலங்கை",
+      "audience": "நான் ஒரு…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "தனிநபர் அல்லது நிறுவனர்"
+        },
+        {
+          "value": "Startup",
+          "label": "ஸ்டார்ட்அப்"
+        },
+        {
+          "value": "Established business",
+          "label": "நிறுவப்பட்ட வணிகம்"
+        },
+        {
+          "value": "Product innovator",
+          "label": "தயாரிப்பு கண்டுபிடிப்பாளர்"
+        }
+      ],
+      "fields": [
+        "உங்கள் பெயர்",
+        "வேலை மின்னஞ்சல்",
+        "உங்கள் யோசனை அல்லது சவாலைப் பற்றி சில வார்த்தைகள்"
+      ],
+      "note": "வரம்பு மற்றும் காலக்கெடுவுடன் பதிலளிக்கிறோம். இறுதி வரம்பு, செலவுகள் மற்றும் மைல்கற்கள் ஒவ்வொரு வாடிக்கையாளருக்கும் ஒரு முன்மொழிவில் உறுதிப்படுத்தப்படுகின்றன."
+    },
+    "stats": [
+      "யோசனை முதல் வளர்ச்சி வரையிலான இணைந்த நிலைகள்",
+      "பார்வையாளர்கள்: நிறுவனர்கள், ஸ்டார்ட்அப்கள் & நிறுவப்பட்ட வணிகங்கள்"
+    ],
+    "metadata": {
+      "description": "7RAA ஒரு ஆராய்ச்சிப் பயணம். நம் சமூகத்தின் பலங்களையும் வாய்ப்புகளையும் ஆராய்ந்து, உலக பிராண்டுகளை உருவாக்க அவற்றை ஒரு தெளிவான வழியாக மாற்றுகிறோம்."
+    },
+    "reachDetails": [
+      "கொழும்பில் எங்கள் குழு உத்தி, வடிவமைப்பு மற்றும் பொறியியலை ஒருங்கிணைக்கிறது.",
+      "நேரடி உரையாடலுக்கு இரு அணிகளுக்கும் பொருத்தமான நேரத்தைத் தேர்ந்தெடுத்து, எழுத்து வடிவில் முன்னேற்றத்தைப் பகிர்கிறோம்.",
+      "பரிசீலனை நேரத்தையும் மைல்கற்களையும் முன்பே ஒப்புக்கொள்கிறோம்.",
+      "பயிலரங்குகள், செயல்விளக்கங்கள், பணிப் பரிமாற்றங்கள் ஆகியவற்றை உங்கள் குழுவின் நேரத்திற்கு ஏற்ப திட்டமிடுகிறோம்."
+    ]
+  },
+  "si": {
+    "ui": {
+      "skip": "අන්තර්ගතයට යන්න",
+      "services": "සේවා",
+      "studio": "චිත්‍රාගාරය",
+      "audience": "අපි උදව් කරන අය",
+      "language": "භාෂාව",
+      "menu": "මෙනුව",
+      "closeMenu": "මෙනුව වසන්න",
+      "contact": "අප හා සම්බන්ධ වන්න",
+      "top": "ඉහළට යන්න",
+      "pause": "චලනය නවත්වන්න",
+      "resume": "චලනය යළි අරඹන්න",
+      "globalReach": "ගෝලීය ප්‍රවේශය",
+      "further": "තවත් දුරට.",
+      "worldwide": "ශ්‍රී ලංකාවේ කොළඹ සිට ලොව පුරා කණ්ඩායම් සමඟ වැඩ කරමු.",
+      "homeTitle": "ශ්‍රී ලංකාවේ අපේ මූලස්ථානය",
+      "homeDetail": "කොළඹදී අපගේ කණ්ඩායම උපාය, නිර්මාණය සහ ඉංජිනේරු කටයුතු එක් කරයි.",
+      "americas": "ඇමරිකා කලාපය",
+      "europe": "යුරෝපය",
+      "asiaPacific": "ආසියා පැසිෆික්",
+      "timezoneTitle": "වේලා කලාප හරහා වැඩ කිරීම",
+      "chooseRegion": "කලාපයක් තෝරන්න",
+      "colombo": "කොළඹ",
+      "exploreReach": "අපේ ගෝලීය ප්‍රවේශය බලන්න",
+      "heroLocation": "ලක්දිව් මුහුද · ශ්‍රී ලංකාව",
+      "coralSea": "කොරල් මුහුද",
+      "chooseOption": "විකල්පයක් තෝරන්න",
+      "continueWhatsapp": "WhatsApp හි ඉදිරියට",
+      "whatsappNote": "WhatsApp හි පණිවිඩය සමාලෝචනය කර යවන්න.",
+      "exploreStories": "කථා බලන්න",
+      "findColombo": "කොළඹදී අපව සොයා ගන්න",
+      "brandProduct": "වෙළඳ නාමය සහ නිෂ්පාදනය",
+      "technology": "තාක්ෂණය",
+      "launchGrowth": "දියත් කිරීම සහ වර්ධනය",
+      "social": "සමාජ මාධ්‍ය",
+      "home": "7RAA මුල් පිටුව",
+      "siteBy": "වෙබ් අඩවි නිර්මාණය"
+    },
+    "hero": {
+      "title": [
+        "ඔබ්බට ඇති",
+        "සත් මුහුදු."
+      ],
+      "description": "ගෝලීය වෙළඳ නාමය සහ තාක්ෂණ සංවර්ධන සමාගම",
+      "cta": "ව්‍යාපෘතියක් ආරම්භ කරන්න"
+    },
+    "about": {
+      "label": "7RAA ගැන",
+      "title": "සෑම විශිෂ්ට නිෂ්පාදනයක්ම අදහසකින් ආරම්භ වේ. එය යථාර්ථයක් කිරීමට අපි උදවු කරමු.",
+      "detail": "පර්යේෂණ, උපාය, වෙළඳ නාම නිර්මාණය, ඩිජිටල් සංවර්ධනය, ඉංජිනේරු කාර්යය, ප්‍රචාරණය සහ දියත් කිරීමේ සහාය හරහා, නිසි හැකියාවන් එක් සම්බන්ධිත ගමනකට ඒකාබද්ධ කරමු. පළමු ප්‍රශ්නයේ සිට පළමු පාරිභෝගිකයා දක්වා, ඊටත් එහා, අදහස් වඩාත් දුරට ළඟා වීමට අපි උදවු කරමු.",
+      "displayTitle": "දේශීය මුල්. විවෘත ක්ෂිතිජ."
+    },
+    "capabilities": {
+      "label": "සේවා",
+      "title": "පළමුව පර්යේෂණය",
+      "detail": "සෑම ව්‍යාපෘතියකටම සෑම සේවාවක්ම අවශ්‍ය නැත. අවශ්‍යතාව තක්සේරු කර, අවශ්‍ය දේ පමණක් ඒකාබද්ධ කරමු.",
+      "cta": "ස්ථර හතම බලන්න",
+      "groups": [
+        {
+          "name": "උපාය",
+          "detail": "ගොඩනඟන්නේ කුමක්ද සහ කෙසේද යන්න සඳහා ප්‍රායෝගික සැලැස්මක්."
+        },
+        {
+          "name": "වෙළඳ නාමය සහ නිෂ්පාදනය",
+          "detail": "සංගත අනන්‍යතාවයක් සහ නිර්මාණ දිශාව."
+        },
+        {
+          "name": "තාක්ෂණය",
+          "detail": "භෞතික කොටස් ඇතුළත් සමෝධානික තාක්ෂණ විසඳුමක්."
+        },
+        {
+          "name": "දියත් කිරීම සහ වර්ධනය",
+          "detail": "දිගටම වර්ධනය වීමට මාර්ගයක් සහිත දියත් කළ විසඳුමක්."
+        }
+      ]
+    },
+    "process": {
+      "label": "සත් මාර්ග",
+      "title": "එක් අදහසක් ස්ථර හතම අනුගමනය කරන්න.",
+      "detail": "ස්ථර හතම සම්පූර්ණ වැඩසටහනක් ලෙස හෝ තෝරාගත් සේවා ලෙස ලබා දිය හැක. ඔබේ ඉලක්කවලට අනුව විෂය පථය සකස් කරයි."
+    },
+    "stages": [
+      {
+        "title": "පර්යේෂණ සහ සොයාගැනීම",
+        "summary": "පර්යේෂණ මත පදනම් වූ පදනමක් සහ පැහැදිලි අවස්ථාවක්.",
+        "detail": "කිසිවක් ගොඩනැගීමට පෙර, වෙළඳපොළ, ඔබේ පරිශීලකයින් සහ තරඟකරුවන් අධ්‍යයනය කරමු.",
+        "deliverables": [
+          "වෙළඳපොළ සහ ප්‍රේක්ෂක පර්යේෂණ",
+          "තරඟකරුවන්ගේ විශ්ලේෂණය",
+          "වෙළඳපොළ හිඩැස් හඳුනාගැනීම",
+          "ශක්‍යතා තහවුරු කිරීම"
+        ]
+      },
+      {
+        "title": "ගෘහ නිර්මාණය සහ උපාය",
+        "summary": "ගොඩනඟන්නේ කුමක්ද සහ කෙසේද යන්න සඳහා ප්‍රායෝගික සැලැස්මක්.",
+        "detail": "සත්‍යාපිත අදහස විෂය පථය, මාර්ගසිතියම සහ තාක්ෂණික ගෘහ නිර්මාණය සහිත සැලැස්මක් බවට පරිවර්තනය කරමු.",
+        "deliverables": [
+          "ව්‍යාපාර සහ නිෂ්පාදන ආකෘතිය",
+          "විෂය පථය සහ මාර්ගසිතියම",
+          "තාක්ෂණික ගෘහ නිර්මාණය",
+          "සැපයුම් අවධි සහ ප්‍රමුඛතා"
+        ]
+      },
+      {
+        "title": "වෙළඳ නාමය සහ අනන්‍යතාව",
+        "summary": "සංගත අනන්‍යතාවයක් සහ නිර්මාණ දිශාව.",
+        "detail": "මිනිසුන් මතක තබා ගන්නා නම, ලාංඡනය, වර්ණ සහ වෙළඳ නාමය නිර්මාණය කරමු.",
+        "deliverables": [
+          "නම් කිරීම සහ ස්ථානගත කිරීම",
+          "ලාංඡනය සහ දෘශ්‍ය අනන්‍යතාව",
+          "වර්ණ, අකුරු සහ මාර්ගෝපදේශ",
+          "UI/UX නිර්මාණය"
+        ]
+      },
+      {
+        "title": "යෙදුම සහ ඩිජිටල් නිෂ්පාදනය",
+        "summary": "එකඟ වූ අවශ්‍යතාවලට අනුව ගොඩනඟන ලද ක්‍රියාකාරී ඩිජිටල් නිෂ්පාදන.",
+        "detail": "නිෂ්පාදනයට ජීවය දෙන වෙබ් අඩවි, යෙදුම් සහ පසු-අන්තය ගොඩනඟමු.",
+        "deliverables": [
+          "වෙබ් අඩවි සහ වෙබ් යෙදුම්",
+          "Android යෙදුම්",
+          "iOS යෙදුම්",
+          "පසු-අන්තය, API සහ දත්ත සමුදාය",
+          "පරීක්ෂාව සහ යෙදවීම",
+          "නිෂ්පාදන ඒකාබද්ධ කිරීම"
+        ]
+      },
+      {
+        "title": "ඉංජිනේරු කාර්යය සහ ඒකාබද්ධ කිරීම",
+        "summary": "භෞතික කොටස් ඇතුළත් සමෝධානික තාක්ෂණ විසඳුමක්.",
+        "detail": "නිෂ්පාදනයට අවශ්‍ය වූ විට මෘදුකාංග දෘඪාංග, කාවැද්දූ පද්ධති සහ IoT සමඟ සම්බන්ධ කරමු.",
+        "deliverables": [
+          "දෘඪාංග නිෂ්පාදන සංවර්ධනය",
+          "කාවැද්දූ මෘදුකාංග සහ ෆර්ම්වෙයා",
+          "IoT සහ සම්බන්ධිත උපාංග",
+          "මූලාකෘති සහ පරීක්ෂාව"
+        ]
+      },
+      {
+        "title": "ප්‍රචාරණය සහ විස්තෘත කිරීම",
+        "summary": "ඔබට මැනිය හැකි, ස්ථාවර වෙළඳපොළ පැවැත්මක්.",
+        "detail": "නිවැරදි ප්‍රේක්ෂකයින් වෙත අන්තර්ගතය, නිර්මාණය සහ ප්‍රචාරණ මගින් වෙළඳ නාමය ගෙන යන්නෙමු.",
+        "deliverables": [
+          "ඩිජිටල් අලෙවිකරණ උපාය",
+          "සමාජ මාධ්‍ය සහ අන්තර්ගතය",
+          "නිර්මාණය, ඡායාරූප සහ වීඩියෝ",
+          "ගෙවන ප්‍රචාරණ",
+          "කාර්ය සාධන වාර්තා කිරීම"
+        ]
+      },
+      {
+        "title": "ක්‍රියාත්මක කිරීම සහ දියුණුව",
+        "summary": "දිගටම වර්ධනය වීමට මාර්ගයක් සහිත දියත් කළ විසඳුමක්.",
+        "detail": "විසඳුම දිගටම වර්ධනය වීමට දියත් කර, පුළුල් කර, අඛණ්ඩව වැඩි දියුණු කරමු.",
+        "deliverables": [
+          "නිෂ්පාදන සහ වෙළඳ නාම දියත් කිරීම",
+          "වෙළඳපොළ හඳුන්වාදීම",
+          "ක්‍රියාත්මක කිරීමේ සහාය",
+          "නඩත්තුව සහ වැඩිදියුණු කිරීම",
+          "ව්‍යාප්ත කිරීමේ සැලසුම්"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "ළඟා වන්න",
+        "ආකර්ෂණය කරන්න",
+        "විස්තාරණය කරන්න"
+      ],
+      "detail": "7RAA හි බාහිර අරමුණ. එය ස්ථර හතේ සැපයුම් රාමුව ප්‍රතිස්ථාපනය නොකර එය සම්පූරණය කරයි."
+    },
+    "audience": {
+      "label": "විසඳුම්",
+      "title": "ගොඩනඟන සෑම කෙනෙකුටම ගොඩනගා ඇත.",
+      "detail": "සෑම ව්‍යාපෘතියකටම සෑම සේවාවක්ම අවශ්‍ය නැත. අවශ්‍යතාව තක්සේරු කර, අවශ්‍ය දේ පමණක් ඒකාබද්ධ කරමු.",
+      "groups": [
+        {
+          "name": "පුද්ගලයින් සහ ව්‍යවසායකයින්",
+          "value": "Individual or founder",
+          "title": "සත්‍යාපනය කර හැඩගස්වන්න",
+          "description": "අදහසක් පර්යේෂණ, උපාය සහ පැහැදිලි පළමු අනුවාදයක් සහිත කළ හැකි නිෂ්පාදනයක් හෝ ව්‍යාපාරයක් බවට පරිවර්තනය කරන්න."
+        },
+        {
+          "name": "ස්ටාර්ට්අප්",
+          "value": "Startup",
+          "title": "ගොඩනඟා දියත් කරන්න",
+          "description": "වෙළඳ නාමය, ඩිජිටල් වේදිකා, යෙදුම් සහ දියත් කිරීමේ පැවැත්ම, එක් සම්බන්ධිත වැඩසටහනක් ලෙස සපයනු ලැබේ."
+        },
+        {
+          "name": "ස්ථාපිත ව්‍යාපාර",
+          "value": "Established business",
+          "title": "නවීකරණය කර පුළුල් කරන්න",
+          "description": "ශුන්‍යයෙන් ආරම්භ නොකර, අනන්‍යතාව, පාරිභෝගික අත්දැකීම, පද්ධති සහ වෙළඳපොළ ළඟා වීම අලුත් කරන්න."
+        }
+      ]
+    },
+    "why": {
+      "label": "7RAA ඇයි",
+      "title": "අපගේ ප්‍රජාවෙන් ලෝක වෙළඳ නාම මෙතරම් අඩුවෙන් පැන නැගුණේ ඇයි?",
+      "detail": "7RAA යනු පර්යේෂණ ගමනකි. අපගේ ප්‍රජාවේ ශක්තීන් සහ අවස්ථා ගවේෂණය කර, ලෝක වෙළඳ නාම ගොඩනැගීමට එය පැහැදිලි මාර්ගයක් බවට පරිවර්තනය කරමු.",
+      "blocks": [
+        {
+          "label": "ප්‍රශ්නය",
+          "title": "දක්ෂතාවය සහ ප්‍රාග්ධනය ඇත, නමුත් ගෝලීය වෙළඳ නාම කිහිපයක් පමණයි",
+          "detail": "අපගේ ප්‍රජාවේ ලොව පුරා දක්ෂ පුද්ගලයින් සහ ව්‍යවසායකයින් සිටිති. නමුත් දේශීයව ආරම්භ වන බොහෝ ව්‍යාපාර ගෝලීය වෙළඳ නාම බවට වර්ධනය නොවේ. ඇයි?"
+        },
+        {
+          "label": "ගමන",
+          "title": "පර්යේෂණය කරන්න, පසුව ගොඩනඟන්න",
+          "detail": "හේතු සහ අවස්ථා පර්යේෂණය කරමු, ඉන්පසු හිඩැස වසා දැමීමට ක්‍රමයක් නිර්මාණය කරමු: අදහස සහ උපායේ සිට වෙළඳ නාමය, නිෂ්පාදනය සහ වෙළඳපොළ දක්වා."
+        },
+        {
+          "label": "අත්දැකීම",
+          "title": "අප ගොඩනඟා වර්ධනය කළ වෙළඳ නාම",
+          "detail": "7RAA පිටුපස ඇති කණ්ඩායම HABB Global සහ 24hours.lk ගොඩනඟා වර්ධනය කර ඇත. එම අත්දැකීම Seven Ways ක්‍රමය හැඩගස්වයි, අප එය අන් අයට බෙදාගනිමු."
+        }
+      ]
+    },
+    "stories": {
+      "label": "කථා සහ සංවාද",
+      "title": "ඔබේම කාලයේදී ගමන ඉගෙන ගන්න.",
+      "detail": "වීඩියෝ, විශේෂඥ කථා සහ පොඩ්කාස්ට් සමඟ ආරම්භ කරමු. ඒවා පර්යේෂණය සහ Seven Ways ක්‍රමය බෙදා ගනී.",
+      "status": "ඉක්මනින් එනවා",
+      "blocks": [
+        {
+          "title": "වෙළඳ නාම කථා වීඩියෝව",
+          "detail": "අපගේ ප්‍රජාවෙන් ලෝක වෙළඳ නාම තවමත් ඇයි පැන නොනැගුණේ සහ ඒ ගැන අපට කළ හැක්කේ මොනවාද."
+        },
+        {
+          "title": "අත්දැකීම් කථා",
+          "detail": "ව්‍යවසායකයින් සහ විශේෂඥයින් ව්‍යාපාර ගොඩනගා වර්ධනය කිරීමෙන් ඉගෙන ගත් දේ බෙදා ගනී."
+        },
+        {
+          "title": "7RAA පොඩ්කාස්ට්",
+          "detail": "දේශීය මූලයන්ගෙන් ගෝලීය වෙළඳ නාම ගොඩනැගීම ගැන පර්යේෂණය, උපාය සහ දීර්ඝ සංවාද."
+        }
+      ]
+    },
+    "faq": {
+      "label": "ප්‍රශ්න",
+      "title": "නිතර අසන ප්‍රශ්න.",
+      "items": [
+        [
+          "7RAA යනු කුමක්ද?",
+          "7RAA යනු පර්යේෂණ ගමනකි. අපගේ දේශීය ප්‍රජාවේ ශක්තීන් සහ අවස්ථා ගවේෂණය කර, ඒවායින් ලෝක වෙළඳ නාම ගොඩනැගීමට අපගේ Seven Ways ක්‍රමය භාවිත කරමු."
+        ],
+        [
+          "පළමුව පර්යේෂණය කරන්නේ ඇයි?",
+          "බොහෝ ව්‍යාපාර නිෂ්පාදනයකින් ආරම්භ කර වෙළඳපොළක් බලාපොරොත්තු වේ. අපි පර්යේෂණයෙන් ආරම්භ කරමු: පාරිභෝගිකයින් කවුද, හිඩැස කුමක්ද, සෑම දෙයක්ම ගොඩනගන්නට පෙර අදහසට අවශ්‍ය කුමක්ද."
+        ],
+        [
+          "Seven Ways යනු කුමක්ද?",
+          "පර්යේෂණය සහ සොයාගැනීම, ගෘහ නිර්මාණය සහ උපාය, වෙළඳ නාමය සහ අනන්‍යතාව, යෙදුම සහ ඩිජිටල් නිෂ්පාදන සංවර්ධනය, ඉංජිනේරු කාර්යය සහ ඒකාබද්ධ කිරීම, ප්‍රචාරණය සහ විස්තෘත කිරීම, සහ ක්‍රියාත්මක කිරීම සහ දියුණුව."
+        ],
+        [
+          "7RAA කා වෙනුවෙන්ද?",
+          "ශ්‍රී ලංකාවේ සහ ලොව පුරා ව්‍යවසායකයින්, ස්ටාර්ට්අප් සහ ස්ථාපිත ව්‍යාපාර, අදහසක් ගෝලීයව වර්ධනය විය හැකි වෙළඳ නාමයක් බවට පත් කිරීමට කැමති අයට."
+        ],
+        [
+          "මට මෙම ගමනට එක් විය හැකිද?",
+          "ඔව්. ඔබේ අදහස, අත්දැකීම හෝ දැනුම සම්බන්ධතා පෝරමය හෝ info@7raa.com හරහා බෙදා ගන්න. අපි මෙය අපගේ ප්‍රජාව සමඟ ගොඩනඟමු."
+        ],
+        [
+          "7RAA පිහිටා ඇත්තේ කොහේද?",
+          "7RAA පිහිටා ඇත්තේ ශ්‍රී ලංකාවේ කොළඹ, Maradana Road, Colombo 01000 හිය. ලොව පුරා පාරිභෝගිකයින් සමඟ වැඩ කරමු."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "සංවාදයක් ආරම්භ කරන්න",
+      "title": [
+        "අදහසේ සිට අනන්‍යතාව දක්වා.",
+        "අනන්‍යතාවයේ සිට නවෝත්පාදනය දක්වා."
+      ],
+      "detail": "ඔබ ගොඩනඟන්නේ කුමක්ද කියන්න. කෙටි උපදේශන සැලැස්මක් සහ ගැලපෙන ස්ථර ආපසු එවන්නෙමු.",
+      "address": "Maradana Road, Colombo 01000, ශ්‍රී ලංකාව",
+      "audience": "මම…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "පුද්ගලයා හෝ ව්‍යවසායක"
+        },
+        {
+          "value": "Startup",
+          "label": "ස්ටාර්ට්අප්"
+        },
+        {
+          "value": "Established business",
+          "label": "ස්ථාපිත ව්‍යාපාරයක්"
+        },
+        {
+          "value": "Product innovator",
+          "label": "නිෂ්පාදන නවෝත්පාදක"
+        }
+      ],
+      "fields": [
+        "ඔබේ නම",
+        "වැඩ ඊ-මේල්",
+        "ඔබේ අදහස හෝ අභියෝගය ගැන කෙටි වචන කිහිපයක්"
+      ],
+      "note": "විෂය පථය සහ කාල රාමුව සමඟ පිළිතුරු දෙමු. අවසාන විෂය පථය, පිරිවැය සහ සන්ධිස්ථාන සෑම පාරිභෝගිකයෙකුටම යෝජනාවකින් තහවුරු කරයි."
+    },
+    "stats": [
+      "අදහසේ සිට වර්ධනය දක්වා සම්බන්ධිත ස්ථර",
+      "ප්‍රේක්ෂකයින්: ව්‍යවසායකයින්, ස්ටාර්ට්අප් සහ ස්ථාපිත ව්‍යාපාර"
+    ],
+    "metadata": {
+      "description": "7RAA යනු පර්යේෂණ ගමනකි. අපගේ ප්‍රජාවේ ශක්තීන් සහ අවස්ථා ගවේෂණය කර, ලෝක වෙළඳ නාම ගොඩනැගීමට එය පැහැදිලි මාර්ගයක් බවට පරිවර්තනය කරමු."
+    },
+    "reachDetails": [
+      "කොළඹදී අපගේ කණ්ඩායම උපාය, නිර්මාණය සහ ඉංජිනේරු කටයුතු එක් කරයි.",
+      "සජීවී සාකච්ඡා සඳහා හවුල් වේලාවන් එකඟ වී, ප්‍රගතිය ලිඛිතව බෙදා ගනිමු.",
+      "සමාලෝචන කාලසටහන සහ සන්ධිස්ථාන කලින් එකඟ වෙමු.",
+      "වැඩමුළු, ආදර්ශන සහ භාරදීම් ඔබේ කණ්ඩායමට ගැළපෙන වේලාවල සැලසුම් කරමු."
+    ]
+  },
+  "de": {
+    "ui": {
+      "skip": "Zum Inhalt",
+      "services": "Leistungen",
+      "studio": "Studio",
+      "audience": "Für wen",
+      "language": "Sprache",
+      "menu": "Menü",
+      "closeMenu": "Menü schließen",
+      "contact": "Kontakt aufnehmen",
+      "top": "Nach oben",
+      "pause": "Bewegung pausieren",
+      "resume": "Bewegung fortsetzen",
+      "globalReach": "Globale Reichweite",
+      "further": "Gemeinsam weiter.",
+      "worldwide": "In Colombo, Sri Lanka, zu Hause. Weltweit mit Teams verbunden.",
+      "homeTitle": "Unser Standort in Sri Lanka",
+      "homeDetail": "In Colombo bringt unser Team Strategie, Design und Entwicklung zusammen.",
+      "americas": "Amerika",
+      "europe": "Europa",
+      "asiaPacific": "Asien-Pazifik",
+      "timezoneTitle": "Zusammenarbeit über Zeitzonen hinweg",
+      "chooseRegion": "Region wählen",
+      "colombo": "Colombo",
+      "exploreReach": "Unsere globale Reichweite",
+      "heroLocation": "Lakkadivensee · Sri Lanka",
+      "coralSea": "Korallenmeer",
+      "chooseOption": "Option auswählen",
+      "continueWhatsapp": "In WhatsApp fortfahren",
+      "whatsappNote": "Prüfen und senden Sie Ihre Nachricht in WhatsApp.",
+      "exploreStories": "Geschichten entdecken",
+      "findColombo": "Besuchen Sie uns in Colombo",
+      "brandProduct": "Marke & Produkt",
+      "technology": "Technologie",
+      "launchGrowth": "Marktstart & Wachstum",
+      "social": "Soziale Medien",
+      "home": "7RAA Startseite",
+      "siteBy": "Website von"
+    },
+    "hero": {
+      "title": [
+        "Jenseits der",
+        "sieben Meere."
+      ],
+      "description": "Globale Marken- und Technologieentwicklungsfirma",
+      "cta": "Projekt starten"
+    },
+    "about": {
+      "label": "Über 7RAA",
+      "title": "Jedes großartige Produkt beginnt mit einer Idee. Wir helfen, sie Wirklichkeit werden zu lassen.",
+      "detail": "Durch Forschung, Strategie, Branding, digitale Entwicklung, Engineering, Werbung und Launch-Unterstützung bringen wir die richtigen Fähigkeiten in einer verbundenen Reise zusammen. Von der ersten Frage bis zum ersten Kunden und darüber hinaus helfen wir Ideen, weiter zu kommen.",
+      "displayTitle": "Lokal verwurzelt. Weltweit offen."
+    },
+    "capabilities": {
+      "label": "Leistungen",
+      "title": "Zuerst Forschung",
+      "detail": "Nicht jedes Projekt braucht jede Leistung. Wir prüfen den Bedarf und koordinieren nur, was nötig ist.",
+      "cta": "Die sieben Stufen entdecken",
+      "groups": [
+        {
+          "name": "Strategie",
+          "detail": "Ein praktischer Bauplan für das, was gebaut wird, und wie."
+        },
+        {
+          "name": "Marke & Produkt",
+          "detail": "Eine stimmige Identität und Designrichtung."
+        },
+        {
+          "name": "Technologie",
+          "detail": "Eine integrierte Technologielösung, einschließlich physischer Komponenten."
+        },
+        {
+          "name": "Marktstart & Wachstum",
+          "detail": "Eine gestartete Lösung mit einem Weg zu weiterem Wachstum."
+        }
+      ]
+    },
+    "process": {
+      "label": "Die sieben Wege",
+      "title": "Verfolgen Sie eine Idee durch alle sieben Stufen.",
+      "detail": "Die sieben Stufen können als vollständiges Programm oder als ausgewählte Leistungen umgesetzt werden. Ihr Umfang wird auf Ihre Ziele abgestimmt."
+    },
+    "stages": [
+      {
+        "title": "Forschung & Entdeckung",
+        "summary": "Eine fundierte Basis und eine klarere Chance.",
+        "detail": "Wir untersuchen den Markt, Ihre Nutzer und Wettbewerber, bevor irgendetwas gebaut wird.",
+        "deliverables": [
+          "Markt- & Zielgruppenforschung",
+          "Wettbewerbsanalyse",
+          "Ermittlung von Marktlücken",
+          "Machbarkeitsprüfung"
+        ]
+      },
+      {
+        "title": "Architektur & Strategie",
+        "summary": "Ein praktischer Bauplan für das, was gebaut wird, und wie.",
+        "detail": "Wir verwandeln die geprüfte Idee in einen Plan mit Umfang, Roadmap und technischer Architektur.",
+        "deliverables": [
+          "Geschäfts- & Produktmodell",
+          "Umfang & Roadmap",
+          "Technische Architektur",
+          "Lieferphasen & Prioritäten"
+        ]
+      },
+      {
+        "title": "Branding & Identität",
+        "summary": "Eine stimmige Identität und Designrichtung.",
+        "detail": "Wir gestalten Namen, Logo, Farben und eine Marke, an die sich Menschen erinnern.",
+        "deliverables": [
+          "Namensgebung & Positionierung",
+          "Logo & visuelle Identität",
+          "Farben, Typografie & Richtlinien",
+          "UI/UX-Design"
+        ]
+      },
+      {
+        "title": "Anwendung & digitales Produkt",
+        "summary": "Digitale Produkte, die nach den vereinbarten Anforderungen entwickelt werden.",
+        "detail": "Wir bauen die Websites, Apps und das Backend, die das Produkt zum Leben erwecken.",
+        "deliverables": [
+          "Websites & Webanwendungen",
+          "Android-Anwendungen",
+          "iOS-Anwendungen",
+          "Backend, APIs & Datenbanken",
+          "Tests & Bereitstellung",
+          "Produktintegration"
+        ]
+      },
+      {
+        "title": "Engineering & Integration",
+        "summary": "Eine integrierte Technologielösung, einschließlich physischer Komponenten.",
+        "detail": "Wir verbinden Software mit Hardware, eingebetteten Systemen und IoT, wenn ein Produkt es braucht.",
+        "deliverables": [
+          "Entwicklung von Hardwareprodukten",
+          "Eingebettete Software & Firmware",
+          "IoT & vernetzte Geräte",
+          "Prototyping & Test"
+        ]
+      },
+      {
+        "title": "Werbung & Verstärkung",
+        "summary": "Eine konsistente Marktpräsenz, die Sie messen können.",
+        "detail": "Wir bringen die Marke mit Inhalten, Design und Kampagnen zur richtigen Zielgruppe.",
+        "deliverables": [
+          "Digitale Marketingstrategie",
+          "Social Media & Inhalte",
+          "Design, Foto & Video",
+          "Bezahlte Kampagnen",
+          "Leistungsberichte"
+        ]
+      },
+      {
+        "title": "Aktivierung & Weiterentwicklung",
+        "summary": "Eine gestartete Lösung mit einem Weg zu weiterem Wachstum.",
+        "detail": "Wir starten, rollen aus und verbessern laufend, damit die Lösung weiter wächst.",
+        "deliverables": [
+          "Produkt- & Markenlaunch",
+          "Markteinführung",
+          "Unterstützung bei der Umsetzung",
+          "Wartung & Verbesserung",
+          "Expansionsplanung"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "ERREICHEN",
+        "ANZIEHEN",
+        "VERSTÄRKEN"
+      ],
+      "detail": "Der nach außen gerichtete Zweck von 7RAA. Er ergänzt das Sieben-Stufen-Modell, ersetzt es aber nicht."
+    },
+    "audience": {
+      "label": "Lösungen",
+      "title": "Gebaut für alle, die aufbauen.",
+      "detail": "Nicht jedes Projekt braucht jede Leistung. Wir prüfen den Bedarf und koordinieren nur, was nötig ist.",
+      "groups": [
+        {
+          "name": "Einzelpersonen & Gründer",
+          "value": "Individual or founder",
+          "title": "Prüfen & formen",
+          "description": "Eine Idee mit Forschung, Strategie und einer klaren ersten Version zu einem tragfähigen Produkt oder Unternehmen machen."
+        },
+        {
+          "name": "Startups",
+          "value": "Startup",
+          "title": "Aufbauen & starten",
+          "description": "Marke, digitale Plattformen, Anwendungen und Launch-Präsenz, als ein verbundenes Programm umgesetzt."
+        },
+        {
+          "name": "Etablierte Unternehmen",
+          "value": "Established business",
+          "title": "Modernisieren & ausbauen",
+          "description": "Identität, Kundenerlebnis, Systeme und Marktreichweite auffrischen, ohne bei null anzufangen."
+        }
+      ]
+    },
+    "why": {
+      "label": "Warum 7RAA",
+      "title": "Warum kommen so wenige Weltmarken aus unserer Community?",
+      "detail": "7RAA ist eine Forschungsreise. Wir untersuchen die Stärken und Chancen unserer Community und machen daraus einen klaren Weg, Weltmarken aufzubauen.",
+      "blocks": [
+        {
+          "label": "Die Frage",
+          "title": "Talent und Kapital, aber wenige globale Marken",
+          "detail": "Unsere Community hat qualifizierte Menschen und Unternehmer auf der ganzen Welt. Doch viele lokal gestartete Unternehmen wachsen nicht zu globalen Marken. Warum?"
+        },
+        {
+          "label": "Die Reise",
+          "title": "Erst forschen, dann bauen",
+          "detail": "Wir erforschen die Ursachen und Chancen und entwerfen dann einen Weg, die Lücke zu schließen: von Idee und Strategie bis zu Marke, Produkt und Markt."
+        },
+        {
+          "label": "Die Erfahrung",
+          "title": "Marken, die wir aufgebaut und wachsen lassen haben",
+          "detail": "Das Team hinter 7RAA hat HABB Global und 24hours.lk aufgebaut und wachsen lassen. Diese Erfahrung prägt die Seven-Ways-Methode, die wir anderen zur Verfügung stellen."
+        }
+      ]
+    },
+    "stories": {
+      "label": "Geschichten und Gespräche",
+      "title": "Lernen Sie die Reise in Ihrem eigenen Tempo kennen.",
+      "detail": "Wir starten mit Videos, Expertengesprächen und Podcasts, die Forschung und die Seven-Ways-Methode teilen.",
+      "status": "Demnächst",
+      "blocks": [
+        {
+          "title": "Markengeschichte als Video",
+          "detail": "Warum noch keine Weltmarken aus unserer Community entstanden sind und was wir dagegen tun können."
+        },
+        {
+          "title": "Erfahrungsgespräche",
+          "detail": "Gründer und Experten teilen, was sie beim Aufbau und Wachstum von Unternehmen gelernt haben."
+        },
+        {
+          "title": "Der 7RAA-Podcast",
+          "detail": "Ausführliche Gespräche über Forschung, Strategie und den Aufbau globaler Marken aus lokalen Wurzeln."
+        }
+      ]
+    },
+    "faq": {
+      "label": "Fragen",
+      "title": "Häufig gestellte Fragen.",
+      "items": [
+        [
+          "Was ist 7RAA?",
+          "7RAA ist eine Forschungsreise. Wir untersuchen die Stärken und Chancen unserer lokalen Community und nutzen unsere Seven-Ways-Methode, um daraus Weltmarken aufzubauen."
+        ],
+        [
+          "Warum zuerst forschen?",
+          "Die meisten Unternehmen beginnen mit einem Produkt und hoffen auf einen Markt. Wir beginnen mit Forschung: Wer sind die Kunden, wo liegt die Lücke und was braucht die Idee, bevor etwas gebaut wird."
+        ],
+        [
+          "Was sind die Seven Ways?",
+          "Forschung & Entdeckung, Architektur & Strategie, Branding & Identität, Anwendung & digitale Produktentwicklung, Engineering & Integration, Werbung & Verstärkung sowie Aktivierung & Weiterentwicklung."
+        ],
+        [
+          "Für wen ist 7RAA?",
+          "Gründer, Startups und etablierte Unternehmen in Sri Lanka und weltweit, die eine Idee in eine Marke verwandeln wollen, die global wachsen kann."
+        ],
+        [
+          "Kann ich bei der Reise mitmachen?",
+          "Ja. Teilen Sie Ihre Idee, Erfahrung oder Ihr Wissen über das Kontaktformular oder per E-Mail an info@7raa.com. Wir bauen das gemeinsam mit unserer Community auf."
+        ],
+        [
+          "Wo ist 7RAA ansässig?",
+          "7RAA ist in Colombo, Sri Lanka, an der Maradana Road, Colombo 01000, ansässig und arbeitet mit Kunden weltweit zusammen."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "Ein Gespräch beginnen",
+      "title": [
+        "Von der Idee zur Identität.",
+        "Von der Identität zur Innovation."
+      ],
+      "detail": "Erzählen Sie uns, was Sie aufbauen. Wir antworten mit einem kurzen Beratungsplan und den passenden Stufen.",
+      "address": "Maradana Road, Colombo 01000, Sri Lanka",
+      "audience": "Ich bin…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "Privatperson oder Gründer"
+        },
+        {
+          "value": "Startup",
+          "label": "Startup"
+        },
+        {
+          "value": "Established business",
+          "label": "Etabliertes Unternehmen"
+        },
+        {
+          "value": "Product innovator",
+          "label": "Produktinnovator"
+        }
+      ],
+      "fields": [
+        "Ihr Name",
+        "Geschäftliche E-Mail",
+        "Ein paar Worte zu Ihrer Idee oder Herausforderung"
+      ],
+      "note": "Wir antworten mit Umfang und Zeitplan. Der endgültige Umfang, die Kosten und Meilensteine werden für jeden Kunden in einem Angebot bestätigt."
+    },
+    "stats": [
+      "verbundene Stufen von der Idee bis zum Wachstum",
+      "Zielgruppen: Gründer, Startups & etablierte Unternehmen"
+    ],
+    "metadata": {
+      "description": "7RAA ist eine Forschungsreise. Wir untersuchen die Stärken und Chancen unserer Community und machen daraus einen klaren Weg, Weltmarken aufzubauen."
+    },
+    "reachDetails": [
+      "In Colombo bringt unser Team Strategie, Design und Entwicklung zusammen.",
+      "Wir vereinbaren gemeinsame Zeiten für Gespräche und teilen schriftliche Updates zwischen den Terminen.",
+      "Wir stimmen Termine für Reviews und gemeinsame Meilensteine ab.",
+      "Wir planen Workshops, Demos und Übergaben zu Zeiten, die für Ihr Team passen."
+    ]
+  },
+  "fr": {
+    "ui": {
+      "skip": "Aller au contenu",
+      "services": "Services",
+      "studio": "Studio",
+      "audience": "Pour qui",
+      "language": "Langue",
+      "menu": "Menu",
+      "closeMenu": "Fermer le menu",
+      "contact": "Contactez-nous",
+      "top": "Haut de page",
+      "pause": "Mettre en pause",
+      "resume": "Reprendre les animations",
+      "globalReach": "Portée mondiale",
+      "further": "Aller plus loin.",
+      "worldwide": "Basés à Colombo, au Sri Lanka. Nous travaillons avec des équipes du monde entier.",
+      "homeTitle": "Notre base au Sri Lanka",
+      "homeDetail": "À Colombo, notre équipe réunit stratégie, design et ingénierie.",
+      "americas": "Amériques",
+      "europe": "Europe",
+      "asiaPacific": "Asie-Pacifique",
+      "timezoneTitle": "Travailler à travers les fuseaux horaires",
+      "chooseRegion": "Choisir une région",
+      "colombo": "Colombo",
+      "exploreReach": "Voir notre portée mondiale",
+      "heroLocation": "Mer des Laquedives · Sri Lanka",
+      "coralSea": "Mer de Corail",
+      "chooseOption": "Sélectionner une option",
+      "continueWhatsapp": "Continuer dans WhatsApp",
+      "whatsappNote": "Relisez et envoyez votre message dans WhatsApp.",
+      "exploreStories": "Découvrir les histoires",
+      "findColombo": "Retrouvez-nous à Colombo",
+      "brandProduct": "Marque et produit",
+      "technology": "Technologie",
+      "launchGrowth": "Lancement et croissance",
+      "social": "Réseaux sociaux",
+      "home": "Accueil 7RAA",
+      "siteBy": "Site par"
+    },
+    "hero": {
+      "title": [
+        "Au-delà des",
+        "sept mers."
+      ],
+      "description": "Entreprise mondiale de développement de marques et de technologies",
+      "cta": "Démarrer un projet"
+    },
+    "about": {
+      "label": "À propos de 7RAA",
+      "title": "Chaque grand produit commence par une idée. Nous aidons à la rendre réelle.",
+      "detail": "Grâce à la recherche, la stratégie, l'image de marque, le développement numérique, l'ingénierie, la publicité et l'accompagnement au lancement, nous réunissons les bonnes compétences dans un parcours unique. De la première question au premier client, et au-delà, nous aidons les idées à aller plus loin.",
+      "displayTitle": "Des racines locales. Des horizons ouverts."
+    },
+    "capabilities": {
+      "label": "Services",
+      "title": "La recherche d'abord",
+      "detail": "Tous les projets n'ont pas besoin de tous les services. Nous évaluons le besoin et ne coordonnons que ce qui est nécessaire.",
+      "cta": "Découvrir les sept étapes",
+      "groups": [
+        {
+          "name": "Stratégie",
+          "detail": "Un plan concret de ce qu'il faut construire et de la manière de le faire."
+        },
+        {
+          "name": "Marque et produit",
+          "detail": "Une identité cohérente et une direction artistique."
+        },
+        {
+          "name": "Technologie",
+          "detail": "Une solution technologique intégrée, y compris les composants physiques."
+        },
+        {
+          "name": "Lancement et croissance",
+          "detail": "Une solution lancée avec une voie vers une croissance continue."
+        }
+      ]
+    },
+    "process": {
+      "label": "Les Sept Voies",
+      "title": "Suivez une idée à travers les sept étapes.",
+      "detail": "Les sept étapes peuvent être réalisées sous forme de programme complet ou de services sélectionnés. Le périmètre est adapté à vos objectifs."
+    },
+    "stages": [
+      {
+        "title": "Recherche et découverte",
+        "summary": "Une base documentée et une opportunité plus claire.",
+        "detail": "Nous étudions le marché, vos utilisateurs et vos concurrents avant toute construction.",
+        "deliverables": [
+          "Étude de marché et du public",
+          "Analyse des concurrents",
+          "Identification des lacunes du marché",
+          "Validation de faisabilité"
+        ]
+      },
+      {
+        "title": "Architecture et stratégie",
+        "summary": "Un plan concret de ce qu'il faut construire et de la manière de le faire.",
+        "detail": "Nous transformons l'idée validée en plan : périmètre, feuille de route et architecture technique.",
+        "deliverables": [
+          "Modèle économique et produit",
+          "Périmètre et feuille de route",
+          "Architecture technique",
+          "Phases de livraison et priorités"
+        ]
+      },
+      {
+        "title": "Image de marque et identité",
+        "summary": "Une identité cohérente et une direction artistique.",
+        "detail": "Nous façonnons le nom, le logo, les couleurs et une marque que les gens retiennent.",
+        "deliverables": [
+          "Nom et positionnement",
+          "Logo et identité visuelle",
+          "Couleurs, typographie et charte",
+          "Design UI/UX"
+        ]
+      },
+      {
+        "title": "Application et produit numérique",
+        "summary": "Des produits numériques fonctionnels, conformes aux exigences convenues.",
+        "detail": "Nous créons les sites, applications et le backend qui donnent vie au produit.",
+        "deliverables": [
+          "Sites web et applications web",
+          "Applications Android",
+          "Applications iOS",
+          "Backend, API et bases de données",
+          "Tests et déploiement",
+          "Intégration du produit"
+        ]
+      },
+      {
+        "title": "Ingénierie et intégration",
+        "summary": "Une solution technologique intégrée, y compris les composants physiques.",
+        "detail": "Nous relions le logiciel au matériel, aux systèmes embarqués et à l'IoT lorsque le produit l'exige.",
+        "deliverables": [
+          "Développement de produits matériels",
+          "Logiciel embarqué et firmware",
+          "IoT et appareils connectés",
+          "Prototypage et tests"
+        ]
+      },
+      {
+        "title": "Publicité et amplification",
+        "summary": "Une présence sur le marché cohérente et mesurable.",
+        "detail": "Nous faisons connaître la marque au bon public grâce à des contenus, du design et des campagnes.",
+        "deliverables": [
+          "Stratégie de marketing digital",
+          "Réseaux sociaux et contenu",
+          "Design, photo et vidéo",
+          "Campagnes payantes",
+          "Rapports de performance"
+        ]
+      },
+      {
+        "title": "Activation et développement",
+        "summary": "Une solution lancée avec une voie vers une croissance continue.",
+        "detail": "Nous lançons, déployons et améliorons en continu pour que la solution continue de croître.",
+        "deliverables": [
+          "Lancement du produit et de la marque",
+          "Mise sur le marché",
+          "Accompagnement à la mise en œuvre",
+          "Maintenance et amélioration",
+          "Planification de l'expansion"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "ATTEINDRE",
+        "ATTIRER",
+        "AMPLIFIER"
+      ],
+      "detail": "La vocation tournée vers l'extérieur de 7RAA. Elle complète le cadre de livraison en sept étapes sans le remplacer."
+    },
+    "audience": {
+      "label": "Solutions",
+      "title": "Conçu pour tous ceux qui construisent.",
+      "detail": "Tous les projets n'ont pas besoin de tous les services. Nous évaluons le besoin et ne coordonnons que ce qui est nécessaire.",
+      "groups": [
+        {
+          "name": "Particuliers et fondateurs",
+          "value": "Individual or founder",
+          "title": "Valider et façonner",
+          "description": "Transformer une idée en produit ou entreprise viable, avec de la recherche, une stratégie et une première version claire."
+        },
+        {
+          "name": "Startups",
+          "value": "Startup",
+          "title": "Construire et lancer",
+          "description": "Marque, plateformes numériques, applications et présence de lancement, livrées comme un programme unique."
+        },
+        {
+          "name": "Entreprises établies",
+          "value": "Established business",
+          "title": "Moderniser et développer",
+          "description": "Renouveler l'identité, l'expérience client, les systèmes et la portée sur le marché, sans repartir de zéro."
+        }
+      ]
+    },
+    "why": {
+      "label": "Pourquoi 7RAA",
+      "title": "Pourquoi si peu de marques mondiales sont-elles issues de notre communauté ?",
+      "detail": "7RAA est un parcours de recherche. Nous étudions les forces et les opportunités de notre communauté, puis nous en faisons une voie claire pour bâtir des marques mondiales.",
+      "blocks": [
+        {
+          "label": "La question",
+          "title": "Des talents et des capitaux, mais peu de marques mondiales",
+          "detail": "Notre communauté compte des personnes qualifiées et des entrepreneurs partout dans le monde. Pourtant, beaucoup d'entreprises nées localement ne deviennent jamais des marques mondiales. Pourquoi ?"
+        },
+        {
+          "label": "Le parcours",
+          "title": "Rechercher, puis construire",
+          "detail": "Nous étudions les causes et les opportunités, puis concevons une méthode pour combler l'écart : de l'idée et de la stratégie à la marque, au produit et au marché."
+        },
+        {
+          "label": "L'expérience",
+          "title": "Les marques que nous avons construites et fait croître",
+          "detail": "L'équipe de 7RAA a construit et fait grandir HABB Global et 24hours.lk. Cette expérience façonne la méthodologie Seven Ways, que nous partageons avec d'autres."
+        }
+      ]
+    },
+    "stories": {
+      "label": "Histoires et échanges",
+      "title": "Découvrez le parcours à votre rythme.",
+      "detail": "Nous commençons par des vidéos, des interventions d'experts et des podcasts qui partagent la recherche et la méthodologie Seven Ways.",
+      "status": "Bientôt disponible",
+      "blocks": [
+        {
+          "title": "Vidéo : l'histoire de la marque",
+          "detail": "Pourquoi les marques mondiales ne sont pas encore issues de notre communauté, et ce que nous pouvons y faire."
+        },
+        {
+          "title": "Témoignages d'expérience",
+          "detail": "Fondateurs et experts partagent ce qu'ils ont appris en construisant et en développant des entreprises."
+        },
+        {
+          "title": "Le podcast 7RAA",
+          "detail": "Conversations approfondies sur la recherche, la stratégie et la construction de marques mondiales à partir de racines locales."
+        }
+      ]
+    },
+    "faq": {
+      "label": "Questions",
+      "title": "Questions fréquentes.",
+      "items": [
+        [
+          "Qu'est-ce que 7RAA ?",
+          "7RAA est un parcours de recherche. Nous étudions les forces et les opportunités de notre communauté locale, puis nous utilisons notre méthodologie Seven Ways pour bâtir des marques mondiales à partir d'elles."
+        ],
+        [
+          "Pourquoi commencer par la recherche ?",
+          "La plupart des entreprises commencent par un produit et espèrent un marché. Nous commençons par la recherche : qui sont les clients, quel est l'écart et ce dont l'idée a besoin avant toute construction."
+        ],
+        [
+          "Quelles sont les Seven Ways ?",
+          "Recherche et découverte, architecture et stratégie, image de marque et identité, application et développement de produits numériques, ingénierie et intégration, publicité et amplification, et activation et développement."
+        ],
+        [
+          "À qui s'adresse 7RAA ?",
+          "Aux fondateurs, startups et entreprises établies au Sri Lanka et dans le monde qui veulent transformer une idée en marque capable de croître à l'international."
+        ],
+        [
+          "Puis-je rejoindre le parcours ?",
+          "Oui. Partagez votre idée, votre expérience ou vos connaissances via le formulaire de contact ou par e-mail à info@7raa.com. Nous construisons cela avec notre communauté."
+        ],
+        [
+          "Où est situé 7RAA ?",
+          "7RAA est basé à Colombo, au Sri Lanka, Maradana Road, Colombo 01000, et travaille avec des clients dans le monde entier."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "Démarrer une conversation",
+      "title": [
+        "De l'idée à l'identité.",
+        "De l'identité à l'innovation."
+      ],
+      "detail": "Dites-nous ce que vous construisez. Nous répondrons avec un court plan de consultation et les étapes adaptées.",
+      "address": "Maradana Road, Colombo 01000, Sri Lanka",
+      "audience": "Je suis…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "Particulier ou fondateur"
+        },
+        {
+          "value": "Startup",
+          "label": "Startup"
+        },
+        {
+          "value": "Established business",
+          "label": "Entreprise établie"
+        },
+        {
+          "value": "Product innovator",
+          "label": "Innovateur produit"
+        }
+      ],
+      "fields": [
+        "Votre nom",
+        "E-mail professionnel",
+        "Quelques mots sur votre idée ou votre défi"
+      ],
+      "note": "Nous répondons avec un périmètre et un calendrier. Le périmètre final, les coûts et les jalons sont confirmés dans une proposition pour chaque client."
+    },
+    "stats": [
+      "étapes connectées, de l'idée à la croissance",
+      "publics : fondateurs, startups et entreprises établies"
+    ],
+    "metadata": {
+      "description": "7RAA est un parcours de recherche. Nous étudions les forces et les opportunités de notre communauté, puis nous en faisons une voie claire pour bâtir des marques mondiales."
+    },
+    "reachDetails": [
+      "À Colombo, notre équipe réunit stratégie, design et ingénierie.",
+      "Nous fixons des créneaux communs pour échanger et partageons des mises à jour écrites entre les réunions.",
+      "Nous convenons du calendrier des revues et de jalons communs pour faciliter les décisions.",
+      "Nous planifions ateliers, démonstrations et relais aux heures qui conviennent à votre équipe."
+    ]
+  },
+  "nl": {
+    "ui": {
+      "skip": "Naar de inhoud",
+      "services": "Diensten",
+      "studio": "Studio",
+      "audience": "Voor wie",
+      "language": "Taal",
+      "menu": "Menu",
+      "closeMenu": "Menu sluiten",
+      "contact": "Neem contact op",
+      "top": "Naar boven",
+      "pause": "Animaties pauzeren",
+      "resume": "Animaties hervatten",
+      "globalReach": "Wereldwijd bereik",
+      "further": "Samen verder.",
+      "worldwide": "Gevestigd in Colombo, Sri Lanka. We werken met teams wereldwijd.",
+      "homeTitle": "Onze thuisbasis in Sri Lanka",
+      "homeDetail": "In Colombo werkt ons team samen aan strategie, ontwerp en engineering.",
+      "americas": "Amerika",
+      "europe": "Europa",
+      "asiaPacific": "Azië-Pacific",
+      "timezoneTitle": "Samenwerken over tijdzones",
+      "chooseRegion": "Kies een regio",
+      "colombo": "Colombo",
+      "exploreReach": "Bekijk ons wereldwijde bereik",
+      "heroLocation": "Laccadivenzee · Sri Lanka",
+      "coralSea": "Koraalzee",
+      "chooseOption": "Kies een optie",
+      "continueWhatsapp": "Verder in WhatsApp",
+      "whatsappNote": "Controleer en verstuur je bericht in WhatsApp.",
+      "exploreStories": "Ontdek de verhalen",
+      "findColombo": "Vind ons in Colombo",
+      "brandProduct": "Merk & product",
+      "technology": "Technologie",
+      "launchGrowth": "Lancering & groei",
+      "social": "Sociale media",
+      "home": "7RAA startpagina",
+      "siteBy": "Website door"
+    },
+    "hero": {
+      "title": [
+        "Voorbij de",
+        "zeven zeeën."
+      ],
+      "description": "Wereldwijd merk- en technologieontwikkelingsbedrijf",
+      "cta": "Start een project"
+    },
+    "about": {
+      "label": "Over 7RAA",
+      "title": "Elk goed product begint met een idee. Wij helpen het werkelijkheid te maken.",
+      "detail": "Door onderzoek, strategie, branding, digitale ontwikkeling, engineering, advertenties en ondersteuning bij de lancering brengen we de juiste expertise samen in één verbonden reis. Van de eerste vraag tot de eerste klant en daarna, helpen we idees verder komen.",
+      "displayTitle": "Lokale wortels. Open horizon."
+    },
+    "capabilities": {
+      "label": "Diensten",
+      "title": "Eerst onderzoek",
+      "detail": "Niet elk project heeft elke dienst nodig. We beoordelen de behoefte en coördineren alleen wat nodig is.",
+      "cta": "Bekijk de zeven stappen",
+      "groups": [
+        {
+          "name": "Strategie",
+          "detail": "Een praktische blauwdruk voor wat je bouwt en hoe."
+        },
+        {
+          "name": "Merk & product",
+          "detail": "Een samenhangende identiteit en ontwerprichting."
+        },
+        {
+          "name": "Technologie",
+          "detail": "Een geïntegreerde technologische oplossing, inclusief fysieke onderdelen."
+        },
+        {
+          "name": "Lancering & groei",
+          "detail": "Een gelanceerde oplossing met een weg naar verdere groei."
+        }
+      ]
+    },
+    "process": {
+      "label": "De Zeven Wegen",
+      "title": "Volg één idee door alle zeven stappen.",
+      "detail": "De zeven stappen kunnen als compleet programma of als geselecteerde diensten worden geleverd. Je scope wordt afgestemd op je doelen."
+    },
+    "stages": [
+      {
+        "title": "Onderzoek & ontdekking",
+        "summary": "Een onderbouwde basis en een duidelijkere kans.",
+        "detail": "We onderzoeken de markt, je gebruikers en concurrenten voordat er iets wordt gebouwd.",
+        "deliverables": [
+          "Markt- & doelgroeponderzoek",
+          "Concurrentieanalyse",
+          "Identificeren van marktgaten",
+          "Haalbaarheidsvalidatie"
+        ]
+      },
+      {
+        "title": "Architectuur & strategie",
+        "summary": "Een praktische blauwdruk voor wat je bouwt en hoe.",
+        "detail": "We maken het gevalideerde idee tot een plan met scope, roadmap en technische architectuur.",
+        "deliverables": [
+          "Bedrijfs- & productmodel",
+          "Scope & roadmap",
+          "Technische architectuur",
+          "Leverfasen & prioriteiten"
+        ]
+      },
+      {
+        "title": "Branding & identiteit",
+        "summary": "Een samenhangende identiteit en ontwerprichting.",
+        "detail": "We bepalen de naam, het logo, de kleuren en een merk dat mensen onthouden.",
+        "deliverables": [
+          "Naamgeving & positionering",
+          "Logo & visuele identiteit",
+          "Kleur, typografie & richtlijnen",
+          "UI/UX-ontwerp"
+        ]
+      },
+      {
+        "title": "Applicatie & digitaal product",
+        "summary": "Werkende digitale producten die zijn gebouwd volgens de afgesproken eisen.",
+        "detail": "We bouwen de websites, apps en backend die het product tot leven brengen.",
+        "deliverables": [
+          "Websites & webapplicaties",
+          "Android-applicaties",
+          "iOS-applicaties",
+          "Backend, API's & databases",
+          "Testen & uitrol",
+          "Productintegratie"
+        ]
+      },
+      {
+        "title": "Engineering & integratie",
+        "summary": "Een geïntegreerde technologische oplossing, inclusief fysieke onderdelen.",
+        "detail": "We verbinden software met hardware, embedded systemen en IoT wanneer een product dat nodig heeft.",
+        "deliverables": [
+          "Ontwikkeling van hardwareproducten",
+          "Embedded software & firmware",
+          "IoT & verbonden apparaten",
+          "Prototyping & testen"
+        ]
+      },
+      {
+        "title": "Advertenties & versterking",
+        "summary": "Een consistente marktaanwezigheid die je kunt meten.",
+        "detail": "We brengen het merk via content, ontwerp en campagnes bij het juiste publiek.",
+        "deliverables": [
+          "Digitale marketingstrategie",
+          "Social media & content",
+          "Ontwerp, foto & video",
+          "Betaalde campagnes",
+          "Prestatierapportage"
+        ]
+      },
+      {
+        "title": "Activatie & doorontwikkeling",
+        "summary": "Een gelanceerde oplossing met een weg naar verdere groei.",
+        "detail": "We lanceren, rollen uit en verbeteren voortdurend, zodat de oplossing blijft groeien.",
+        "deliverables": [
+          "Product- & merklancering",
+          "Marktintroductie",
+          "Ondersteuning bij implementatie",
+          "Onderhoud & verbetering",
+          "Uitbreidingsplanning"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "BEREIK",
+        "TREK AAN",
+        "VERSTERK"
+      ],
+      "detail": "Het naar buiten gerichte doel van 7RAA. Het vult het zeven-stappen-kader aan in plaats van het te vervangen."
+    },
+    "audience": {
+      "label": "Oplossingen",
+      "title": "Gemaakt voor iedereen die bouwt.",
+      "detail": "Niet elk project heeft elke dienst nodig. We beoordelen de behoefte en coördineren alleen wat nodig is.",
+      "groups": [
+        {
+          "name": "Particulieren & oprichters",
+          "value": "Individual or founder",
+          "title": "Valideren & vormgeven",
+          "description": "Maak van een idee een levensvatbaar product of bedrijf, met onderzoek, strategie en een duidelijke eerste versie."
+        },
+        {
+          "name": "Startups",
+          "value": "Startup",
+          "title": "Bouwen & lanceren",
+          "description": "Merk, digitale platforms, applicaties en lanceringspresentie, geleverd als één verbonden programma."
+        },
+        {
+          "name": "Gevestigde bedrijven",
+          "value": "Established business",
+          "title": "Moderniseren & uitbreiden",
+          "description": "Vernieuw identiteit, klantervaring, systemen en marktbereik zonder helemaal opnieuw te beginnen."
+        }
+      ]
+    },
+    "why": {
+      "label": "Waarom 7RAA",
+      "title": "Waarom komen er zo weinig wereldmerken uit onze gemeenschap?",
+      "detail": "7RAA is een onderzoeksreis. We onderzoeken de sterke punten en kansen van onze gemeenschap en maken er een duidelijke weg van om wereldmerken te bouwen.",
+      "blocks": [
+        {
+          "label": "De vraag",
+          "title": "Talent en kapitaal, maar weinig wereldwijde merken",
+          "detail": "Onze gemeenschap heeft bekwame mensen en ondernemers over de hele wereld. Toch groeien veel lokaal gestarte bedrijven nooit uit tot wereldmerken. Waarom?"
+        },
+        {
+          "label": "De reis",
+          "title": "Eerst onderzoeken, dan bouwen",
+          "detail": "We onderzoeken de oorzaken en kansen en ontwerpen daarna een methode om de kloof te dichten: van idee en strategie tot merk, product en markt."
+        },
+        {
+          "label": "De ervaring",
+          "title": "Merken die we hebben gebouwd en laten groeien",
+          "detail": "Het team achter 7RAA heeft HABB Global en 24hours.lk gebouwd en laten groeien. Die ervaring vormt de Seven Ways-methodiek, die we met anderen delen."
+        }
+      ]
+    },
+    "stories": {
+      "label": "Verhalen en gesprekken",
+      "title": "Leer de reis in je eigen tijd kennen.",
+      "detail": "We beginnen met video, deskundigengesprekken en podcasts die het onderzoek en de Seven Ways-methodiek delen.",
+      "status": "Binnenkort",
+      "blocks": [
+        {
+          "title": "Merkverhaal-video",
+          "detail": "Waarom er nog geen wereldmerken uit onze gemeenschap zijn voortgekomen en wat we eraan kunnen doen."
+        },
+        {
+          "title": "Ervaringsgesprekken",
+          "detail": "Oprichters en experts delen wat ze hebben geleerd bij het bouwen en laten groeien van bedrijven."
+        },
+        {
+          "title": "De 7RAA-podcast",
+          "detail": "Diepgaande gesprekken over onderzoek, strategie en het bouwen van wereldmerken vanuit lokale wortels."
+        }
+      ]
+    },
+    "faq": {
+      "label": "Vragen",
+      "title": "Veelgestelde vragen.",
+      "items": [
+        [
+          "Wat is 7RAA?",
+          "7RAA is een onderzoeksreis. We onderzoeken de sterke punten en kansen van onze lokale gemeenschap en gebruiken onze Seven Ways-methodiek om daaruit wereldmerken te bouwen."
+        ],
+        [
+          "Waarom eerst onderzoek?",
+          "De meeste bedrijven beginnen met een product en hopen op een markt. Wij beginnen met onderzoek: wie zijn de klanten, wat is de kloof en wat heeft het idee nodig voordat er iets wordt gebouwd."
+        ],
+        [
+          "Wat zijn de Seven Ways?",
+          "Onderzoek & ontdekking, architectuur & strategie, branding & identiteit, applicatie- & digitale productontwikkeling, engineering & integratie, advertenties & versterking, en activatie & doorontwikkeling."
+        ],
+        [
+          "Voor wie is 7RAA?",
+          "Oprichters, startups en gevestigde bedrijven in Sri Lanka en daarbuiten die een idee willen omzetten in een merk dat wereldwijd kan groeien."
+        ],
+        [
+          "Kan ik meedoen aan de reis?",
+          "Ja. Deel je idee, ervaring of kennis via het contactformulier of per e-mail via info@7raa.com. We bouwen dit samen met onze gemeenschap."
+        ],
+        [
+          "Waar is 7RAA gevestigd?",
+          "7RAA is gevestigd in Colombo, Sri Lanka, Maradana Road, Colombo 01000, en werkt met klanten wereldwijd."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "Start een gesprek",
+      "title": [
+        "Van idee naar identiteit.",
+        "Van identiteit naar innovatie."
+      ],
+      "detail": "Vertel ons wat je bouwt. We sturen je een kort adviesplan en de passende stappen terug.",
+      "address": "Maradana Road, Colombo 01000, Sri Lanka",
+      "audience": "Ik ben een…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "Particulier of oprichter"
+        },
+        {
+          "value": "Startup",
+          "label": "Startup"
+        },
+        {
+          "value": "Established business",
+          "label": "Gevestigd bedrijf"
+        },
+        {
+          "value": "Product innovator",
+          "label": "Productinnovator"
+        }
+      ],
+      "fields": [
+        "Uw naam",
+        "Zakelijk e-mailadres",
+        "Een paar woorden over uw idee of uitdaging"
+      ],
+      "note": "We reageren met een scope en planning. De definitieve scope, kosten en mijlpalen worden per klant bevestigd in een voorstel."
+    },
+    "stats": [
+      "verbonden fasen van idee tot groei",
+      "doelgroepen: oprichters, startups en gevestigde bedrijven"
+    ],
+    "metadata": {
+      "description": "7RAA is een onderzoeksreis. We onderzoeken de sterke punten en kansen van onze gemeenschap en maken er een duidelijke weg van om wereldmerken te bouwen."
+    },
+    "reachDetails": [
+      "In Colombo werkt ons team samen aan strategie, ontwerp en engineering.",
+      "We plannen gesprekken op overlappende tijden en delen voortgang schriftelijk tussen vergaderingen.",
+      "We spreken de beoordelingsmomenten en gezamenlijke mijlpalen vooraf af.",
+      "We plannen workshops, demo’s en overdrachten op tijdstippen die voor je team werken."
+    ]
+  },
+  "ar": {
+    "ui": {
+      "skip": "انتقل إلى المحتوى",
+      "services": "الخدمات",
+      "studio": "الاستوديو",
+      "audience": "من نخدم",
+      "language": "اللغة",
+      "menu": "القائمة",
+      "closeMenu": "إغلاق القائمة",
+      "contact": "تواصل معنا",
+      "top": "العودة إلى الأعلى",
+      "pause": "إيقاف الحركة",
+      "resume": "استئناف الحركة",
+      "globalReach": "وصول عالمي",
+      "further": "إلى آفاق أبعد.",
+      "worldwide": "مقرّنا في كولومبو، سريلانكا، ونعمل مع فرق حول العالم.",
+      "homeTitle": "مقرّنا في سريلانكا",
+      "homeDetail": "يجمع فريقنا بين الاستراتيجية والتصميم والهندسة في كولومبو.",
+      "americas": "الأمريكتان",
+      "europe": "أوروبا",
+      "asiaPacific": "آسيا والمحيط الهادئ",
+      "timezoneTitle": "العمل عبر المناطق الزمنية",
+      "chooseRegion": "اختر منطقة",
+      "colombo": "كولومبو",
+      "exploreReach": "اكتشف نطاق عملنا العالمي",
+      "heroLocation": "بحر لكديف · سريلانكا",
+      "coralSea": "بحر المرجان",
+      "chooseOption": "اختر خيارًا",
+      "continueWhatsapp": "تابع في واتساب",
+      "whatsappNote": "راجع رسالتك وأرسلها في واتساب.",
+      "exploreStories": "اكتشف القصص",
+      "findColombo": "اعثر علينا في كولومبو",
+      "brandProduct": "العلامة والمنتج",
+      "technology": "التقنية",
+      "launchGrowth": "الإطلاق والنمو",
+      "social": "وسائل التواصل الاجتماعي",
+      "home": "الصفحة الرئيسية لـ 7RAA",
+      "siteBy": "تصميم الموقع"
+    },
+    "hero": {
+      "title": [
+        "ما وراء",
+        "البحار السبعة."
+      ],
+      "description": "شركة عالمية لتطوير العلامات التجارية والتقنية",
+      "cta": "ابدأ مشروعًا"
+    },
+    "about": {
+      "label": "عن 7RAA",
+      "title": "كل منتج عظيم يبدأ بفكرة. نساعد على تحويلها إلى واقع.",
+      "detail": "من خلال البحث والاستراتيجية والعلامة التجارية والتطوير الرقمي والهندسة والإعلان ودعم الإطلاق، نجمع القدرات المناسبة في رحلة واحدة مترابطة. من السؤال الأول إلى أول عميل وما بعده، نساعد الأفكار على بلوغ أبعد.",
+      "displayTitle": "جذور محلية. آفاق مفتوحة."
+    },
+    "capabilities": {
+      "label": "الخدمات",
+      "title": "البحث أولًا",
+      "detail": "ليس كل مشروع يحتاج كل الخدمات. نقيّم الحاجة وننسّق ما هو ضروري فقط.",
+      "cta": "استكشف المراحل السبع",
+      "groups": [
+        {
+          "name": "الاستراتيجية",
+          "detail": "مخطط عملي لما يجب بناؤه وكيفية بنائه."
+        },
+        {
+          "name": "العلامة والمنتج",
+          "detail": "هوية متسقة واتجاه تصميمي واضح."
+        },
+        {
+          "name": "التقنية",
+          "detail": "حل تقني متكامل يشمل المكونات المادية."
+        },
+        {
+          "name": "الإطلاق والنمو",
+          "detail": "حل تم إطلاقه مع مسار للاستمرار في النمو."
+        }
+      ]
+    },
+    "process": {
+      "label": "الطرق السبع",
+      "title": "تابع فكرة واحدة عبر المراحل السبع.",
+      "detail": "يمكن تقديم المراحل السبع كبرنامج كامل أو كخدمات مختارة. يتم تحديد النطاق وفق أهدافك."
+    },
+    "stages": [
+      {
+        "title": "البحث والاكتشاف",
+        "summary": "أساس مدروس وفرصة أوضح.",
+        "detail": "ندرس السوق ومستخدميك ومنافسيك قبل بناء أي شيء.",
+        "deliverables": [
+          "بحث السوق والجمهور",
+          "تحليل المنافسين",
+          "تحديد فجوات السوق",
+          "التحقق من الجدوى"
+        ]
+      },
+      {
+        "title": "الهندسة والاستراتيجية",
+        "summary": "مخطط عملي لما يجب بناؤه وكيفية بنائه.",
+        "detail": "نحوّل الفكرة المُتحقَّق منها إلى خطة تتضمن النطاق وخارطة الطريق والبنية التقنية.",
+        "deliverables": [
+          "نموذج الأعمال والمنتج",
+          "النطاق وخارطة الطريق",
+          "البنية التقنية",
+          "مراحل التسليم والأولويات"
+        ]
+      },
+      {
+        "title": "العلامة التجارية والهوية",
+        "summary": "هوية متسقة واتجاه تصميمي واضح.",
+        "detail": "نصيغ الاسم والشعار والألوان وعلامة تجارية يتذكرها الناس.",
+        "deliverables": [
+          "التسمية والتموضع",
+          "الشعار والهوية البصرية",
+          "الألوان والخطوط والإرشادات",
+          "تصميم واجهة المستخدم وتجربته"
+        ]
+      },
+      {
+        "title": "التطبيقات والمنتج الرقمي",
+        "summary": "منتجات رقمية تعمل وفق المتطلبات المتفق عليها.",
+        "detail": "نبني المواقع والتطبيقات والخادم الخلفي الذي يبعث المنتج على الحياة.",
+        "deliverables": [
+          "المواقع وتطبيقات الويب",
+          "تطبيقات Android",
+          "تطبيقات iOS",
+          "الخادم الخلفي وواجهات البرمجة وقواعد البيانات",
+          "الاختبار والنشر",
+          "تكامل المنتج"
+        ]
+      },
+      {
+        "title": "الهندسة والتكامل",
+        "summary": "حل تقني متكامل يشمل المكونات المادية.",
+        "detail": "نربط البرمجيات بالأجهزة والأنظمة المدمجة وإنترنت الأشياء عندما يحتاج المنتج ذلك.",
+        "deliverables": [
+          "تطوير المنتجات المادية",
+          "البرمجيات المدمجة والبرامج الثابتة",
+          "إنترنت الأشياء والأجهزة المتصلة",
+          "النماذج الأولية والاختبار"
+        ]
+      },
+      {
+        "title": "الإعلان والتضخيم",
+        "summary": "حضور متسق في السوق يمكنك قياسه.",
+        "detail": "نوصل العلامة التجارية إلى الجمهور المناسب عبر المحتوى والتصميم والحملات.",
+        "deliverables": [
+          "استراتيجية التسويق الرقمي",
+          "وسائل التواصل الاجتماعي والمحتوى",
+          "التصميم والتصوير والفيديو",
+          "الحملات المدفوعة",
+          "تقارير الأداء"
+        ]
+      },
+      {
+        "title": "التفعيل والتطوير",
+        "summary": "حل تم إطلاقه مع مسار للاستمرار في النمو.",
+        "detail": "نطلق الحل ونوسّعه ونحسّنه باستمرار حتى يواصل النمو.",
+        "deliverables": [
+          "إطلاق المنتج والعلامة التجارية",
+          "التعريف بالسوق",
+          "دعم التنفيذ",
+          "الصيانة والتحسين",
+          "تخطيط التوسع"
+        ]
+      }
+    ],
+    "beliefs": {
+      "words": [
+        "الوصول",
+        "الجذب",
+        "التضخيم"
+      ],
+      "detail": "الغرض الخارجي لـ 7RAA. وهو يكمل إطار التسليم المكون من سبع مراحل دون أن يحل محله."
+    },
+    "audience": {
+      "label": "الحلول",
+      "title": "مصمم لكل من يبني.",
+      "detail": "ليس كل مشروع يحتاج كل الخدمات. نقيّم الحاجة وننسّق ما هو ضروري فقط.",
+      "groups": [
+        {
+          "name": "الأفراد والمؤسسون",
+          "value": "Individual or founder",
+          "title": "التحقق والتشكيل",
+          "description": "حوّل الفكرة إلى منتج أو مشروع قابل للحياة، بالبحث والاستراتيجية ونسخة أولى واضحة."
+        },
+        {
+          "name": "الشركات الناشئة",
+          "value": "Startup",
+          "title": "البناء والإطلاق",
+          "description": "العلامة التجارية والمنصات الرقمية والتطبيقات وحضور الإطلاق، تُقدَّم كبرنامج واحد متكامل."
+        },
+        {
+          "name": "الشركات القائمة",
+          "value": "Established business",
+          "title": "التحديث والتوسع",
+          "description": "جدّد الهوية وتجربة العملاء والأنظمة والوصول إلى السوق دون أن تبدأ من الصفر."
+        }
+      ]
+    },
+    "why": {
+      "label": "لماذا 7RAA",
+      "title": "لماذا خرجت علامات تجارية عالمية قليلة من مجتمعنا؟",
+      "detail": "7RAA رحلة بحثية. ندرس نقاط قوة مجتمعنا وفرصه، ثم نحوّلها إلى طريق واضح لبناء علامات تجارية عالمية.",
+      "blocks": [
+        {
+          "label": "السؤال",
+          "title": "المواهب والرأسمال موجودان، لكن العلامات العالمية قليلة",
+          "detail": "يضم مجتمعنا أشخاصًا موهوبين ورواد أعمال في كل أنحاء العالم. ومع ذلك، كثير من الأعمال التي تبدأ محليًا لا تتحول إلى علامات عالمية. لماذا؟"
+        },
+        {
+          "label": "الرحلة",
+          "title": "ابحث أولًا، ثم ابنِ",
+          "detail": "ندرس الأسباب والفرص، ثم نصمم طريقة لسد الفجوة: من الفكرة والاستراتيجية إلى العلامة والمنتج والسوق."
+        },
+        {
+          "label": "التجربة",
+          "title": "علامات تجارية بنيناها وطوّرناها",
+          "detail": "الفريق خلف 7RAA بنى HABB Global و24hours.lk وطوّرهما. هذه التجربة تشكّل منهجية Seven Ways التي نشاركها مع الآخرين."
+        }
+      ]
+    },
+    "stories": {
+      "label": "قصص وحوارات",
+      "title": "تعرّف على الرحلة بالوتيرة التي تناسبك.",
+      "detail": "نبدأ بالفيديو والمحاضرات مع الخبراء والبودكاست التي تشارك البحث ومنهجية Seven Ways.",
+      "status": "قريبًا",
+      "blocks": [
+        {
+          "title": "فيديو قصة العلامة التجارية",
+          "detail": "لماذا لم تخرج علامات تجارية عالمية من مجتمعنا حتى الآن، وما الذي يمكننا فعله."
+        },
+        {
+          "title": "محاضرات التجربة",
+          "detail": "يشارك المؤسسون والخبراء ما تعلموه من بناء الأعمال وتطويرها."
+        },
+        {
+          "title": "بودكاست 7RAA",
+          "detail": "حوارات معمّقة عن البحث والاستراتيجية وبناء علامات عالمية من جذور محلية."
+        }
+      ]
+    },
+    "faq": {
+      "label": "الأسئلة",
+      "title": "الأسئلة الشائعة.",
+      "items": [
+        [
+          "ما هو 7RAA؟",
+          "7RAA رحلة بحثية. ندرس نقاط قوة مجتمعنا المحلي وفرصه، ثم نستخدم منهجية Seven Ways لبناء علامات تجارية عالمية منها."
+        ],
+        [
+          "لماذا البحث أولًا؟",
+          "معظم الأعمال تبدأ بمنتج وتأمل في سوق. نحن نبدأ بالبحث: من هم العملاء، وما الفجوة، وماذا تحتاج الفكرة قبل بناء أي شيء."
+        ],
+        [
+          "ما هي Seven Ways؟",
+          "البحث والاكتشاف، والهندسة والاستراتيجية، والعلامة التجارية والهوية، وتطوير التطبيقات والمنتجات الرقمية، والهندسة والتكامل، والإعلان والتضخيم، والتفعيل والتطوير."
+        ],
+        [
+          "لمن 7RAA؟",
+          "للمؤسسين والشركات الناشئة والشركات القائمة في سريلانكا وحول العالم، الذين يريدون تحويل فكرة إلى علامة تجارية قادرة على النمو عالميًا."
+        ],
+        [
+          "هل يمكنني الانضمام إلى الرحلة؟",
+          "نعم. شارك فكرتك أو خبرتك أو معرفتك عبر نموذج التواصل أو عبر البريد الإلكتروني info@7raa.com. نحن نبني هذا مع مجتمعنا."
+        ],
+        [
+          "أين يقع 7RAA؟",
+          "يقع 7RAA في كولومبو، سريلانكا، على طريق Maradana Road، Colombo 01000، ويعمل مع عملاء حول العالم."
+        ]
+      ]
+    },
+    "contact": {
+      "label": "ابدأ حوارًا",
+      "title": [
+        "من الفكرة إلى الهوية.",
+        "من الهوية إلى الابتكار."
+      ],
+      "detail": "أخبرنا بما تبنيه. سنرد عليك بخطة استشارة مختصرة والمراحل المناسبة.",
+      "address": "Maradana Road, Colombo 01000، سريلانكا",
+      "audience": "أنا…",
+      "options": [
+        {
+          "value": "Individual or founder",
+          "label": "فرد أو مؤسس"
+        },
+        {
+          "value": "Startup",
+          "label": "شركة ناشئة"
+        },
+        {
+          "value": "Established business",
+          "label": "شركة قائمة"
+        },
+        {
+          "value": "Product innovator",
+          "label": "مبتكر منتجات"
+        }
+      ],
+      "fields": [
+        "اسمك",
+        "البريد الإلكتروني للعمل",
+        "بضع كلمات عن فكرتك أو تحديك"
+      ],
+      "note": "نرد بالنطاق والجدول الزمني. يتم تأكيد النطاق النهائي والتكاليف والمراحل الرئيسية في عرض مخصص لكل عميل."
+    },
+    "stats": [
+      "مراحل مترابطة من الفكرة إلى النمو",
+      "الجمهور: المؤسسون والشركات الناشئة والشركات القائمة"
+    ],
+    "metadata": {
+      "description": "7RAA رحلة بحثية. ندرس نقاط قوة مجتمعنا وفرصه، ثم نحوّلها إلى طريق واضح لبناء علامات تجارية عالمية."
+    },
+    "reachDetails": [
+      "يجمع فريقنا بين الاستراتيجية والتصميم والهندسة في كولومبو.",
+      "نحدد أوقاتًا مشتركة للمناقشات ونشارك تحديثات مكتوبة بين الاجتماعات.",
+      "نتفق مسبقًا على مواعيد المراجعات والمراحل المشتركة لتوضيح القرارات وتسليم العمل.",
+      "نخطط للورش والعروض وتسليم العمل في الأوقات المناسبة لفريقك."
+    ]
+  }
+}
